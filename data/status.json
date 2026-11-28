@@ -238,21 +238,8 @@
   "pending_postmatch_team_stats": 0,
   "provider": "ESPN (public, undocumented)",
   "quality": "EXPERIMENTAL_NO_CALIBRADO",
-  "review_required": {
-    "401910085": {
-      "code": "FECHA_REPROGRAMADA",
-      "detected_utc": "2026-11-28T14:29:02.952680+00:00",
-      "start_utc_archived": "2026-12-04T00:00:00+00:00",
-      "start_utc_provider": "2026-12-03T01:00:00+00:00"
-    },
-    "401910088": {
-      "code": "FECHA_REPROGRAMADA",
-      "detected_utc": "2026-11-28T14:29:02.952680+00:00",
-      "start_utc_archived": "2026-12-04T01:00:00+00:00",
-      "start_utc_provider": "2026-12-03T01:00:00+00:00"
-    }
-  },
-  "review_required_count": 2,
+  "review_required": {},
+  "review_required_count": 0,
   "sorpresas_detectadas": 1,
   "source_circuit_breaker": null,
   "source_distinct_games_returned": 71,
@@ -316,6 +303,6 @@
     "total_staked_eur": 213.0
   },
   "top3_voided": 0,
-  "upcoming": 44,
-  "updated_utc": "2026-11-28T17:39:05.729779+00:00"
+  "upcoming": 46,
+  "updated_utc": "2026-11-28T18:34:11.938595+00:00"
 }

@@ -9486,14 +9486,24 @@
     "market": "handicap",
     "model": "ROLLING_POINTS_CONTEXT_V3",
     "model_version": "NBA_CONTEXT_V3",
+    "original_start_utc": "2026-12-04T00:00:00+00:00",
     "probability": 0.736665,
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
     "result": null,
     "retrospective": false,
+    "schedule_changes": [
+      {
+        "confirmed_utc": "2026-11-28T18:34:11.938595+00:00",
+        "detected_utc": "2026-11-28T14:29:02.952680+00:00",
+        "from": "2026-12-04T00:00:00+00:00",
+        "source": "ESPN",
+        "to": "2026-12-03T01:00:00+00:00"
+      }
+    ],
     "selection": "ATL: +9.5 puntos (hándicap teórico)",
-    "start_utc": "2026-12-04T00:00:00+00:00",
+    "start_utc": "2026-12-03T01:00:00+00:00",
     "status": "PENDIENTE"
   },
   "401910085|team_assists": {
@@ -9514,6 +9524,7 @@
     "market": "team_assists",
     "model": "ROLLING_TEAM_STATS_V2",
     "model_version": "NBA_CONTEXT_V3",
+    "original_start_utc": "2026-12-04T00:00:00+00:00",
     "probability": 0.740529,
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
@@ -9521,8 +9532,17 @@
     "result": null,
     "retrospective": false,
     "sample_games": 12,
+    "schedule_changes": [
+      {
+        "confirmed_utc": "2026-11-28T18:34:11.938595+00:00",
+        "detected_utc": "2026-11-28T14:29:02.952680+00:00",
+        "from": "2026-12-04T00:00:00+00:00",
+        "source": "ESPN",
+        "to": "2026-12-03T01:00:00+00:00"
+      }
+    ],
     "selection": "ATL: OVER 22.5 asistencias del equipo (teórico)",
-    "start_utc": "2026-12-04T00:00:00+00:00",
+    "start_utc": "2026-12-03T01:00:00+00:00",
     "status": "PENDIENTE"
   },
   "401910085|team_threes": {
@@ -9543,6 +9563,7 @@
     "market": "team_threes",
     "model": "ROLLING_TEAM_STATS_V2",
     "model_version": "NBA_CONTEXT_V3",
+    "original_start_utc": "2026-12-04T00:00:00+00:00",
     "probability": 0.747772,
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
@@ -9550,8 +9571,17 @@
     "result": null,
     "retrospective": false,
     "sample_games": 12,
+    "schedule_changes": [
+      {
+        "confirmed_utc": "2026-11-28T18:34:11.938595+00:00",
+        "detected_utc": "2026-11-28T14:29:02.952680+00:00",
+        "from": "2026-12-04T00:00:00+00:00",
+        "source": "ESPN",
+        "to": "2026-12-03T01:00:00+00:00"
+      }
+    ],
     "selection": "IND: UNDER 15.5 triples del equipo (teórico)",
-    "start_utc": "2026-12-04T00:00:00+00:00",
+    "start_utc": "2026-12-03T01:00:00+00:00",
     "status": "PENDIENTE"
   },
   "401910086|handicap": {
@@ -9737,6 +9767,7 @@
     "market": "team_assists",
     "model": "ROLLING_TEAM_STATS_V2",
     "model_version": "NBA_CONTEXT_V3",
+    "original_start_utc": "2026-12-04T01:00:00+00:00",
     "probability": 0.744493,
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
@@ -9744,8 +9775,17 @@
     "result": null,
     "retrospective": false,
     "sample_games": 12,
+    "schedule_changes": [
+      {
+        "confirmed_utc": "2026-11-28T18:34:11.938595+00:00",
+        "detected_utc": "2026-11-28T14:29:02.952680+00:00",
+        "from": "2026-12-04T01:00:00+00:00",
+        "source": "ESPN",
+        "to": "2026-12-03T01:00:00+00:00"
+      }
+    ],
     "selection": "TOR: UNDER 31.5 asistencias del equipo (teórico)",
-    "start_utc": "2026-12-04T01:00:00+00:00",
+    "start_utc": "2026-12-03T01:00:00+00:00",
     "status": "PENDIENTE"
   },
   "401910088|team_rebounds": {
@@ -9766,6 +9806,7 @@
     "market": "team_rebounds",
     "model": "ROLLING_TEAM_STATS_V2",
     "model_version": "NBA_CONTEXT_V3",
+    "original_start_utc": "2026-12-04T01:00:00+00:00",
     "probability": 0.739426,
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
@@ -9773,8 +9814,17 @@
     "result": null,
     "retrospective": false,
     "sample_games": 12,
+    "schedule_changes": [
+      {
+        "confirmed_utc": "2026-11-28T18:34:11.938595+00:00",
+        "detected_utc": "2026-11-28T14:29:02.952680+00:00",
+        "from": "2026-12-04T01:00:00+00:00",
+        "source": "ESPN",
+        "to": "2026-12-03T01:00:00+00:00"
+      }
+    ],
     "selection": "SAS: OVER 37.5 rebotes del equipo (teórico)",
-    "start_utc": "2026-12-04T01:00:00+00:00",
+    "start_utc": "2026-12-03T01:00:00+00:00",
     "status": "PENDIENTE"
   },
   "401910088|total": {
@@ -9793,14 +9843,24 @@
     "market": "total",
     "model": "ROLLING_POINTS_CONTEXT_V3",
     "model_version": "NBA_CONTEXT_V3",
+    "original_start_utc": "2026-12-04T01:00:00+00:00",
     "probability": 0.748115,
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
     "result": null,
     "retrospective": false,
+    "schedule_changes": [
+      {
+        "confirmed_utc": "2026-11-28T18:34:11.938595+00:00",
+        "detected_utc": "2026-11-28T14:29:02.952680+00:00",
+        "from": "2026-12-04T01:00:00+00:00",
+        "source": "ESPN",
+        "to": "2026-12-03T01:00:00+00:00"
+      }
+    ],
     "selection": "OVER 204.5 puntos (teórico)",
-    "start_utc": "2026-12-04T01:00:00+00:00",
+    "start_utc": "2026-12-03T01:00:00+00:00",
     "status": "PENDIENTE"
   },
   "401910089|handicap": {
