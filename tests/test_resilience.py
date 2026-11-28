@@ -177,6 +177,30 @@ class SourceResilienceTests(unittest.TestCase):
         update(self.data,self.site,AT+timedelta(days=3),self.client(),{})
         self.assertTrue(all(p['status']=='PENDIENTE' for p in load(self.data/'picks.json',{}).values()))
 
+    def test_confirmed_future_reprogramming_recovers_without_repricing(self):
+        update(self.data,self.site,AT,self.client(),{})
+        saved=load(self.data/'picks.json',{})
+        date=self.feed.future.strftime('%Y%m%d')
+        moved=self.feed.future-timedelta(hours=5)
+        self.feed.items[date]=[event('NEXT',moved)]
+        first=update(self.data,self.site,AT+timedelta(hours=1),self.client(),{})
+        self.assertEqual(first['review_required_count'],1)
+        second=update(self.data,self.site,AT+timedelta(hours=2),self.client(),{})
+        self.assertEqual(second['review_required_count'],0)
+        new=load(self.data/'picks.json',{})
+        self.assertEqual(set(saved),set(new))
+        for key,row in new.items():
+            self.assertEqual(row['start_utc'],moved.isoformat())
+            self.assertEqual(row['original_start_utc'],saved[key]['start_utc'])
+            self.assertEqual(len(row['schedule_changes']),1)
+            unchanged={k:v for k,v in row.items()
+                       if k not in ('start_utc','original_start_utc','schedule_changes')}
+            self.assertEqual(unchanged,{k:v for k,v in saved[key].items() if k!='start_utc'})
+        third=update(self.data,self.site,AT+timedelta(hours=3),self.client(),{})
+        self.assertEqual(third['review_required_count'],0)
+        self.assertEqual(load(self.data/'picks.json',{}),new)
+        self.assertEqual(len(load(self.data/'games.json',{})['NEXT']['schedule_changes']),1)
+
     def test_changed_result_after_settlement_flags_without_rewriting(self):
         update(self.data,self.site,AT,self.client(),{})
         date=self.feed.future.strftime('%Y%m%d')

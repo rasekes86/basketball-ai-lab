@@ -122,8 +122,36 @@ jobs:
               problems.append('La fuente ESPN ha activado su circuito de protección')
           if status.get('source_failures'):
               problems.append('La última ronda registró errores ESPN de calendario')
-          if status.get('review_required_count'):
-              problems.append('Hay partidos con contradicciones que necesitan revisión manual')
+          # A new future date requires confirmation in a later ingestion.
+          # Warn while awaiting that confirmation; keep real-price conflicts,
+          # expired flags and all other contradictions as actionable failures.
+          flags = status.get('review_required') or {}
+          warnings = []
+          theoretical = json.loads(Path('data/theoretical_extras.json').read_text(encoding='utf-8'))
+          for fixture_id, flag in flags.items():
+              original = utc(flag.get('start_utc_archived'))
+              proposed = utc(flag.get('start_utc_provider'))
+              detected = utc(flag.get('detected_utc'))
+              fixture = games.get(fixture_id, {})
+              records = [r for r in list(picks.values()) + list(theoretical.values())
+                         if r.get('event_id') == fixture_id]
+              safe = (flag.get('code') == 'FECHA_REPROGRAMADA'
+                      and original and proposed and min(original, proposed) > now
+                      and detected and timedelta(0) <= now - detected < timedelta(hours=24)
+                      and fixture.get('status') == 'SCHEDULED'
+                      and fixture_id + '|extra' not in extras and records
+                      and all(r.get('status') == 'PENDIENTE' and r.get('result') is None
+                              and r.get('real_price') is None and utc(r.get('created_utc'))
+                              and utc(r['created_utc']) < proposed
+                              and utc(r.get('start_utc')) == original for r in records))
+              if safe:
+                  warnings.append(f'{fixture_id}: nueva fecha pendiente de confirmación ESPN')
+              else:
+                  problems.append(f'{fixture_id}: contradicción {flag.get("code")} requiere revisión manual')
+          if int(status.get('review_required_count') or 0) != len(flags):
+              problems.append('Conteo de incidencias NBA incoherente')
+          for warning in warnings:
+              print('::warning::NBA HEALTH: ' + warning)
 
           overdue = set()
           for record in list(picks.values()) + list(extras.values()):

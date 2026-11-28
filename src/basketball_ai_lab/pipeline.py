@@ -21,6 +21,39 @@ def days_for_update(now,initial):
     today=now.date()
     return [today+timedelta(days=x) for x in range(-past,future+1)]
 
+def reconcile_future_date(previous, row, records, real_extra, flag, now):
+    """Confirm a safe schedule change on a later ingestion, never reprice.
+    Preserve the original forecast, contract, creation and schedule audit.
+    """
+    older=time_utc(previous.get("start_utc"))
+    newer=time_utc(row.get("start_utc"))
+    detected=time_utc(flag.get("detected_utc"))
+    if (flag.get("code")!="FECHA_REPROGRAMADA"
+            or not detected or detected>=now
+            or not older or not newer or min(older,newer)<=now
+            or previous.get("status")!="SCHEDULED" or row.get("status")!="SCHEDULED"
+            or (previous.get("home"),previous.get("away"))!=(row.get("home"),row.get("away"))
+            or newer!=time_utc(flag.get("start_utc_provider"))
+            or older!=time_utc(flag.get("start_utc_archived"))
+            or real_extra or not records):
+        return False
+    for record in records:
+        created=time_utc(record.get("created_utc"))
+        if (record.get("status")!="PENDIENTE" or record.get("result") is not None
+                or record.get("real_price") is not None or not created or created>=newer
+                or time_utc(record.get("start_utc"))!=older):
+            return False
+    change={"from":previous["start_utc"],"to":row["start_utc"],
+            "detected_utc":flag["detected_utc"],"confirmed_utc":now.isoformat(),
+            "source":"ESPN"}
+    for record in records:
+        record.setdefault("original_start_utc",record["start_utc"])
+        record.setdefault("schedule_changes",[]).append(dict(change))
+        record["start_utc"]=row["start_utc"]
+    row["schedule_changes"]=[*previous.get("schedule_changes",[]),change]
+    return True
+
+
 def update(output=Path("data"),site=Path("site/data"),now=None,client=None,env=None):
     output=Path(output);site=Path(site)
     env=os.environ if env is None else env
@@ -74,9 +107,17 @@ def update(output=Path("data"),site=Path("site/data"),now=None,client=None,env=N
             continue
         for id_,row in current.items():
             previous=games.get(id_)
+            records=[record for record in list(picks.values())+list(theoretical_extras.values())
+                     if record.get("event_id")==id_]
+            real_extra=extras.get(id_+"|extra")
             if previous and id_ in review_flags:
-                continue  # fail closed until reviewed; never auto-reprice
-            has_archive=any(k.startswith(id_+"|") for k in picks) or id_+"|extra" in extras
+                flag=review_flags[id_]
+                if reconcile_future_date(previous,row,records,real_extra,flag,now):
+                    del review_flags[id_]
+                    games[id_]=row
+                # Unsafe changes (including real bookmaker quotes) stay quarantined.
+                continue
+            has_archive=bool(records or real_extra)
             if previous:
                 altered_sides=(previous.get("home"),previous.get("away")) != (row["home"],row["away"])
                 older=time_utc(previous.get("start_utc"))
@@ -95,6 +136,8 @@ def update(output=Path("data"),site=Path("site/data"),now=None,client=None,env=N
                     continue
                 if previous.get("status")=="FINAL" and row.get("status")!="FINAL":
                     continue
+            if previous and previous.get("schedule_changes"):
+                row["schedule_changes"]=previous["schedule_changes"]
             games[id_]=row
         # Logo fallback comes from the provider's actual event payload.
         team_data=logos.setdefault("teams",{})
