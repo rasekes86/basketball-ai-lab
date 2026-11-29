@@ -5618,5 +5618,105 @@
         "threes": 16
       }
     }
+  },
+  "401910046": {
+    "away": "ORL",
+    "home": "WAS",
+    "id": "401910046",
+    "retrieved_utc": "2026-11-29T14:31:27.722811+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-11-28T22:00:00+00:00",
+    "teams": {
+      "ORL": {
+        "assists": 34,
+        "rebounds": 52,
+        "threes": 18
+      },
+      "WAS": {
+        "assists": 22,
+        "rebounds": 37,
+        "threes": 12
+      }
+    }
+  },
+  "401910047": {
+    "away": "BKN",
+    "home": "CHA",
+    "id": "401910047",
+    "retrieved_utc": "2026-11-29T14:31:27.722811+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-11-28T23:00:00+00:00",
+    "teams": {
+      "BKN": {
+        "assists": 27,
+        "rebounds": 39,
+        "threes": 17
+      },
+      "CHA": {
+        "assists": 27,
+        "rebounds": 35,
+        "threes": 11
+      }
+    }
+  },
+  "401910048": {
+    "away": "IND",
+    "home": "CHI",
+    "id": "401910048",
+    "retrieved_utc": "2026-11-29T14:31:27.722811+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-11-29T01:00:00+00:00",
+    "teams": {
+      "CHI": {
+        "assists": 24,
+        "rebounds": 42,
+        "threes": 12
+      },
+      "IND": {
+        "assists": 25,
+        "rebounds": 42,
+        "threes": 10
+      }
+    }
+  },
+  "401910049": {
+    "away": "OKC",
+    "home": "MIL",
+    "id": "401910049",
+    "retrieved_utc": "2026-11-29T14:31:27.722811+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-11-29T01:00:00+00:00",
+    "teams": {
+      "MIL": {
+        "assists": 30,
+        "rebounds": 51,
+        "threes": 16
+      },
+      "OKC": {
+        "assists": 26,
+        "rebounds": 42,
+        "threes": 18
+      }
+    }
+  },
+  "401910050": {
+    "away": "PHI",
+    "home": "HOU",
+    "id": "401910050",
+    "retrieved_utc": "2026-11-29T14:31:27.722811+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-11-29T01:30:00+00:00",
+    "teams": {
+      "HOU": {
+        "assists": 36,
+        "rebounds": 41,
+        "threes": 17
+      },
+      "PHI": {
+        "assists": 23,
+        "rebounds": 35,
+        "threes": 9
+      }
+    }
   }
 }
