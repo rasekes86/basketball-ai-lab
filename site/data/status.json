@@ -1,7 +1,7 @@
 {
   "advanced_stats_enabled": true,
   "boxscores_archived": 286,
-  "boxscores_new": 5,
+  "boxscores_new": 0,
   "boxscores_unavailable": 0,
   "extras_archived": 16,
   "extras_displayed": 110,
@@ -221,9 +221,9 @@
     }
   },
   "new_extras": 0,
-  "new_settlements": 17,
-  "new_theoretical_extras": 1,
-  "new_top3_picks": 3,
+  "new_settlements": 0,
+  "new_theoretical_extras": 0,
+  "new_top3_picks": 0,
   "new_voids": 0,
   "no_historical_repricing": true,
   "no_top3_reasons": {},
@@ -245,7 +245,7 @@
   "source_distinct_games_returned": 75,
   "source_failed_days": 0,
   "source_failures": [],
-  "source_requests": 17,
+  "source_requests": 12,
   "source_successful_days": 12,
   "superseded_future_extras": 0,
   "superseded_future_top3": 0,
@@ -304,5 +304,5 @@
   },
   "top3_voided": 0,
   "upcoming": 43,
-  "updated_utc": "2026-11-29T14:31:27.722811+00:00"
+  "updated_utc": "2026-11-29T16:12:35.185147+00:00"
 }
