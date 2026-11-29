@@ -2325,5 +2325,29 @@
     "selection": "UNDER 230.5 puntos totales (teórico)",
     "start_utc": "2026-12-04T03:00:00+00:00",
     "status": "PENDIENTE"
+  },
+  "401937096|extra_teorica": {
+    "away": "PHX",
+    "contract": {
+      "direction": "over",
+      "line": 220.5,
+      "type": "total"
+    },
+    "created_utc": "2026-11-29T21:55:46.022470+00:00",
+    "event_id": "401937096",
+    "fair_odds": 1.564,
+    "home": "HOU",
+    "id": "401937096|extra_teorica",
+    "market": "extra_theoretical_total",
+    "model_version": "NBA_CONTEXT_V3_EXTRA_REFERENCIA",
+    "probability": 0.639565,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "OVER 220.5 puntos totales (teórico)",
+    "start_utc": "2026-12-06T20:30:00+00:00",
+    "status": "PENDIENTE"
   }
 }
