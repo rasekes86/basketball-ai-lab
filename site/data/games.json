@@ -4159,9 +4159,9 @@
   },
   "401910058": {
     "away": "NOP",
-    "away_score": null,
+    "away_score": 109,
     "home": "POR",
-    "home_score": null,
+    "home_score": 112,
     "id": "401910058",
     "logos": {
       "NOP": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
@@ -4169,7 +4169,7 @@
     },
     "source": "ESPN",
     "start_utc": "2026-11-29T23:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910059": {
     "away": "LAC",

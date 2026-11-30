@@ -5719,6 +5719,66 @@
       }
     }
   },
+  "401910051": {
+    "away": "LAL",
+    "home": "MEM",
+    "id": "401910051",
+    "retrieved_utc": "2026-11-30T03:34:18.914491+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-11-29T21:00:00+00:00",
+    "teams": {
+      "LAL": {
+        "assists": 19,
+        "rebounds": 49,
+        "threes": 13
+      },
+      "MEM": {
+        "assists": 22,
+        "rebounds": 42,
+        "threes": 12
+      }
+    }
+  },
+  "401910052": {
+    "away": "BOS",
+    "home": "SAS",
+    "id": "401910052",
+    "retrieved_utc": "2026-11-30T03:34:18.914491+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-11-29T21:00:00+00:00",
+    "teams": {
+      "BOS": {
+        "assists": 30,
+        "rebounds": 37,
+        "threes": 15
+      },
+      "SAS": {
+        "assists": 34,
+        "rebounds": 44,
+        "threes": 17
+      }
+    }
+  },
+  "401910053": {
+    "away": "PHX",
+    "home": "UTA",
+    "id": "401910053",
+    "retrieved_utc": "2026-11-30T03:34:18.914491+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-11-29T22:00:00+00:00",
+    "teams": {
+      "PHX": {
+        "assists": 22,
+        "rebounds": 42,
+        "threes": 13
+      },
+      "UTA": {
+        "assists": 32,
+        "rebounds": 46,
+        "threes": 19
+      }
+    }
+  },
   "401910054": {
     "away": "MIA",
     "home": "CLE",
