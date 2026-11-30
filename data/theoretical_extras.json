@@ -1388,11 +1388,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "UNDER 235.5 puntos totales (teórico)",
+    "settled_utc": "2026-11-30T01:38:17.895073+00:00",
     "start_utc": "2026-11-29T21:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910052|extra_teorica": {
     "away": "BOS",
@@ -1412,11 +1413,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "OVER 215.5 puntos totales (teórico)",
+    "settled_utc": "2026-11-30T01:38:17.895073+00:00",
     "start_utc": "2026-11-29T21:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910053|extra_teorica": {
     "away": "PHX",
@@ -1436,11 +1438,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
-    "result": null,
+    "result": 0,
     "retrospective": false,
     "selection": "OVER 220.5 puntos totales (teórico)",
+    "settled_utc": "2026-11-30T01:38:17.895073+00:00",
     "start_utc": "2026-11-29T22:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "FALLO"
   },
   "401910054|extra_teorica": {
     "away": "MIA",
@@ -1460,11 +1463,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
-    "result": null,
+    "result": 0,
     "retrospective": false,
     "selection": "UNDER 240.5 puntos totales (teórico)",
+    "settled_utc": "2026-11-30T01:38:17.895073+00:00",
     "start_utc": "2026-11-29T20:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "FALLO"
   },
   "401910055|extra_teorica": {
     "away": "ORL",
@@ -1484,11 +1488,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "UNDER 230.5 puntos totales (teórico)",
+    "settled_utc": "2026-11-30T01:38:17.895073+00:00",
     "start_utc": "2026-11-29T23:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910056|extra_teorica": {
     "away": "ATL",
@@ -1508,11 +1513,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "OVER 215.5 puntos totales (teórico)",
+    "settled_utc": "2026-11-30T01:38:17.895073+00:00",
     "start_utc": "2026-11-29T23:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910057|extra_teorica": {
     "away": "DEN",
@@ -1532,11 +1538,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "OVER 220.5 puntos totales (teórico)",
+    "settled_utc": "2026-11-30T01:38:17.895073+00:00",
     "start_utc": "2026-11-29T23:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910058|extra_teorica": {
     "away": "NOP",
@@ -2348,6 +2355,126 @@
     "retrospective": false,
     "selection": "OVER 220.5 puntos totales (teórico)",
     "start_utc": "2026-12-06T20:30:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401937097|extra_teorica": {
+    "away": "MIL",
+    "contract": {
+      "direction": "under",
+      "line": 230.5,
+      "type": "total"
+    },
+    "created_utc": "2026-11-30T01:38:17.895073+00:00",
+    "event_id": "401937097",
+    "fair_odds": 1.64,
+    "home": "UTA",
+    "id": "401937097|extra_teorica",
+    "market": "extra_theoretical_total",
+    "model_version": "NBA_CONTEXT_V3_EXTRA_REFERENCIA",
+    "probability": 0.609846,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "UNDER 230.5 puntos totales (teórico)",
+    "start_utc": "2026-12-06T22:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401937098|extra_teorica": {
+    "away": "ORL",
+    "contract": {
+      "direction": "over",
+      "line": 220.5,
+      "type": "total"
+    },
+    "created_utc": "2026-11-30T01:38:17.895073+00:00",
+    "event_id": "401937098",
+    "fair_odds": 1.628,
+    "home": "CLE",
+    "id": "401937098|extra_teorica",
+    "market": "extra_theoretical_total",
+    "model_version": "NBA_CONTEXT_V3_EXTRA_REFERENCIA",
+    "probability": 0.614402,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "OVER 220.5 puntos totales (teórico)",
+    "start_utc": "2026-12-06T23:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401937099|extra_teorica": {
+    "away": "WAS",
+    "contract": {
+      "direction": "under",
+      "line": 230.5,
+      "type": "total"
+    },
+    "created_utc": "2026-11-30T01:38:17.895073+00:00",
+    "event_id": "401937099",
+    "fair_odds": 1.566,
+    "home": "NYK",
+    "id": "401937099|extra_teorica",
+    "market": "extra_theoretical_total",
+    "model_version": "NBA_CONTEXT_V3_EXTRA_REFERENCIA",
+    "probability": 0.638553,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "UNDER 230.5 puntos totales (teórico)",
+    "start_utc": "2026-12-06T23:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401937100|extra_teorica": {
+    "away": "LAC",
+    "contract": {
+      "direction": "under",
+      "line": 230.5,
+      "type": "total"
+    },
+    "created_utc": "2026-11-30T01:38:17.895073+00:00",
+    "event_id": "401937100",
+    "fair_odds": 1.63,
+    "home": "MIN",
+    "id": "401937100|extra_teorica",
+    "market": "extra_theoretical_total",
+    "model_version": "NBA_CONTEXT_V3_EXTRA_REFERENCIA",
+    "probability": 0.613368,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "UNDER 230.5 puntos totales (teórico)",
+    "start_utc": "2026-12-07T00:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401937101|extra_teorica": {
+    "away": "LAL",
+    "contract": {
+      "direction": "over",
+      "line": 220.5,
+      "type": "total"
+    },
+    "created_utc": "2026-11-30T01:38:17.895073+00:00",
+    "event_id": "401937101",
+    "fair_odds": 1.593,
+    "home": "OKC",
+    "id": "401937101|extra_teorica",
+    "market": "extra_theoretical_total",
+    "model_version": "NBA_CONTEXT_V3_EXTRA_REFERENCIA",
+    "probability": 0.627563,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "OVER 220.5 puntos totales (teórico)",
+    "start_utc": "2026-12-07T00:00:00+00:00",
     "status": "PENDIENTE"
   }
 }
