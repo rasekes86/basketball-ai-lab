@@ -5798,5 +5798,125 @@
         "threes": 14
       }
     }
+  },
+  "401910055": {
+    "away": "ORL",
+    "home": "DET",
+    "id": "401910055",
+    "retrieved_utc": "2026-11-30T17:23:25.966423+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-11-29T23:00:00+00:00",
+    "teams": {
+      "DET": {
+        "assists": 27,
+        "rebounds": 31,
+        "threes": 11
+      },
+      "ORL": {
+        "assists": 29,
+        "rebounds": 51,
+        "threes": 13
+      }
+    }
+  },
+  "401910056": {
+    "away": "ATL",
+    "home": "NYK",
+    "id": "401910056",
+    "retrieved_utc": "2026-11-30T17:23:25.966423+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-11-29T23:00:00+00:00",
+    "teams": {
+      "ATL": {
+        "assists": 36,
+        "rebounds": 56,
+        "threes": 19
+      },
+      "NYK": {
+        "assists": 23,
+        "rebounds": 37,
+        "threes": 11
+      }
+    }
+  },
+  "401910057": {
+    "away": "DEN",
+    "home": "TOR",
+    "id": "401910057",
+    "retrieved_utc": "2026-11-30T17:23:25.966423+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-11-29T23:00:00+00:00",
+    "teams": {
+      "DEN": {
+        "assists": 22,
+        "rebounds": 36,
+        "threes": 7
+      },
+      "TOR": {
+        "assists": 32,
+        "rebounds": 40,
+        "threes": 9
+      }
+    }
+  },
+  "401910058": {
+    "away": "NOP",
+    "home": "POR",
+    "id": "401910058",
+    "retrieved_utc": "2026-11-30T17:23:25.966423+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-11-29T23:00:00+00:00",
+    "teams": {
+      "NOP": {
+        "assists": 18,
+        "rebounds": 43,
+        "threes": 10
+      },
+      "POR": {
+        "assists": 20,
+        "rebounds": 49,
+        "threes": 12
+      }
+    }
+  },
+  "401910059": {
+    "away": "LAC",
+    "home": "GSW",
+    "id": "401910059",
+    "retrieved_utc": "2026-11-30T17:23:25.966423+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-11-30T01:30:00+00:00",
+    "teams": {
+      "GSW": {
+        "assists": 31,
+        "rebounds": 50,
+        "threes": 16
+      },
+      "LAC": {
+        "assists": 32,
+        "rebounds": 41,
+        "threes": 12
+      }
+    }
+  },
+  "401910060": {
+    "away": "MIN",
+    "home": "SAC",
+    "id": "401910060",
+    "retrieved_utc": "2026-11-30T17:23:25.966423+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-11-30T02:00:00+00:00",
+    "teams": {
+      "MIN": {
+        "assists": 28,
+        "rebounds": 49,
+        "threes": 11
+      },
+      "SAC": {
+        "assists": 14,
+        "rebounds": 49,
+        "threes": 9
+      }
+    }
   }
 }
