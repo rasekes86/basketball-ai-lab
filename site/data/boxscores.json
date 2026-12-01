@@ -5918,5 +5918,45 @@
         "threes": 9
       }
     }
+  },
+  "401910061": {
+    "away": "WAS",
+    "home": "CHA",
+    "id": "401910061",
+    "retrieved_utc": "2026-12-01T05:02:25.671727+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-01T00:00:00+00:00",
+    "teams": {
+      "CHA": {
+        "assists": 30,
+        "rebounds": 45,
+        "threes": 16
+      },
+      "WAS": {
+        "assists": 24,
+        "rebounds": 36,
+        "threes": 12
+      }
+    }
+  },
+  "401910062": {
+    "away": "DEN",
+    "home": "DET",
+    "id": "401910062",
+    "retrieved_utc": "2026-12-01T05:02:25.671727+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-01T00:00:00+00:00",
+    "teams": {
+      "DEN": {
+        "assists": 23,
+        "rebounds": 48,
+        "threes": 9
+      },
+      "DET": {
+        "assists": 36,
+        "rebounds": 37,
+        "threes": 18
+      }
+    }
   }
 }
