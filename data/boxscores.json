@@ -5958,5 +5958,105 @@
         "threes": 18
       }
     }
+  },
+  "401910063": {
+    "away": "OKC",
+    "home": "BKN",
+    "id": "401910063",
+    "retrieved_utc": "2026-12-01T09:06:03.841529+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-01T00:30:00+00:00",
+    "teams": {
+      "BKN": {
+        "assists": 25,
+        "rebounds": 37,
+        "threes": 18
+      },
+      "OKC": {
+        "assists": 19,
+        "rebounds": 48,
+        "threes": 12
+      }
+    }
+  },
+  "401910064": {
+    "away": "LAL",
+    "home": "HOU",
+    "id": "401910064",
+    "retrieved_utc": "2026-12-01T09:06:03.841529+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-01T00:30:00+00:00",
+    "teams": {
+      "HOU": {
+        "assists": 30,
+        "rebounds": 35,
+        "threes": 12
+      },
+      "LAL": {
+        "assists": 22,
+        "rebounds": 41,
+        "threes": 15
+      }
+    }
+  },
+  "401910065": {
+    "away": "BOS",
+    "home": "DAL",
+    "id": "401910065",
+    "retrieved_utc": "2026-12-01T09:06:03.841529+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-01T01:00:00+00:00",
+    "teams": {
+      "BOS": {
+        "assists": 36,
+        "rebounds": 43,
+        "threes": 17
+      },
+      "DAL": {
+        "assists": 22,
+        "rebounds": 34,
+        "threes": 11
+      }
+    }
+  },
+  "401910066": {
+    "away": "SAS",
+    "home": "MIL",
+    "id": "401910066",
+    "retrieved_utc": "2026-12-01T09:06:03.841529+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-01T01:00:00+00:00",
+    "teams": {
+      "MIL": {
+        "assists": 38,
+        "rebounds": 53,
+        "threes": 20
+      },
+      "SAS": {
+        "assists": 32,
+        "rebounds": 43,
+        "threes": 24
+      }
+    }
+  },
+  "401910067": {
+    "away": "NOP",
+    "home": "SAC",
+    "id": "401910067",
+    "retrieved_utc": "2026-12-01T09:06:03.841529+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-01T03:00:00+00:00",
+    "teams": {
+      "NOP": {
+        "assists": 22,
+        "rebounds": 46,
+        "threes": 12
+      },
+      "SAC": {
+        "assists": 19,
+        "rebounds": 39,
+        "threes": 8
+      }
+    }
   }
 }

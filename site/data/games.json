@@ -4285,9 +4285,9 @@
   },
   "401910067": {
     "away": "NOP",
-    "away_score": null,
+    "away_score": 113,
     "home": "SAC",
-    "home_score": null,
+    "home_score": 105,
     "id": "401910067",
     "logos": {
       "NOP": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
@@ -4295,7 +4295,7 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-01T03:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910068": {
     "away": "IND",
