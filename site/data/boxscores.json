@@ -6178,5 +6178,45 @@
         "threes": 9
       }
     }
+  },
+  "401910074": {
+    "away": "MIN",
+    "home": "POR",
+    "id": "401910074",
+    "retrieved_utc": "2026-12-02T12:40:27.534872+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-02T04:00:00+00:00",
+    "teams": {
+      "MIN": {
+        "assists": 24,
+        "rebounds": 53,
+        "threes": 15
+      },
+      "POR": {
+        "assists": 24,
+        "rebounds": 51,
+        "threes": 8
+      }
+    }
+  },
+  "401910075": {
+    "away": "UTA",
+    "home": "GSW",
+    "id": "401910075",
+    "retrieved_utc": "2026-12-02T12:40:27.534872+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-02T03:00:00+00:00",
+    "teams": {
+      "GSW": {
+        "assists": 25,
+        "rebounds": 38,
+        "threes": 13
+      },
+      "UTA": {
+        "assists": 31,
+        "rebounds": 44,
+        "threes": 15
+      }
+    }
   }
 }
