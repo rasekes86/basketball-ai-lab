@@ -1,9 +1,9 @@
 {
   "odds_budget": {
-    "last_remaining": "497",
+    "last_remaining": "494",
     "month": "2026-12",
-    "used": 3
+    "used": 6
   },
-  "odds_day": "2026-12-01",
+  "odds_day": "2026-12-02",
   "odds_recheck_day": "2026-11-19"
 }
