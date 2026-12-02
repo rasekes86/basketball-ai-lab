@@ -4299,9 +4299,9 @@
   },
   "401910068": {
     "away": "IND",
-    "away_score": null,
+    "away_score": 124,
     "home": "CLE",
-    "home_score": null,
+    "home_score": 107,
     "id": "401910068",
     "logos": {
       "CLE": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
@@ -4309,13 +4309,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-02T00:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910069": {
     "away": "MEM",
-    "away_score": null,
+    "away_score": 97,
     "home": "PHI",
-    "home_score": null,
+    "home_score": 103,
     "id": "401910069",
     "logos": {
       "MEM": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
@@ -4323,13 +4323,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-02T00:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910070": {
     "away": "ATL",
-    "away_score": null,
+    "away_score": 100,
     "home": "MIA",
-    "home_score": null,
+    "home_score": 105,
     "id": "401910070",
     "logos": {
       "ATL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
@@ -4337,13 +4337,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-02T00:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910071": {
     "away": "NYK",
-    "away_score": null,
+    "away_score": 117,
     "home": "CHI",
-    "home_score": null,
+    "home_score": 123,
     "id": "401910071",
     "logos": {
       "CHI": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
@@ -4351,13 +4351,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-02T01:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910072": {
     "away": "TOR",
-    "away_score": null,
+    "away_score": 114,
     "home": "HOU",
-    "home_score": null,
+    "home_score": 119,
     "id": "401910072",
     "logos": {
       "HOU": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
@@ -4365,7 +4365,7 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-02T01:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910073": {
     "away": "LAC",

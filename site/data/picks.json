@@ -8366,11 +8366,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "UNDER 249.5 puntos (teórico)",
+    "settled_utc": "2026-12-02T04:22:13.646987+00:00",
     "start_utc": "2026-12-02T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910069|team_assists": {
     "away": "MEM",
@@ -8450,11 +8451,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "UNDER 249.5 puntos (teórico)",
+    "settled_utc": "2026-12-02T04:22:13.646987+00:00",
     "start_utc": "2026-12-02T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910070|team_assists": {
     "away": "ATL",
@@ -8563,11 +8565,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "CHI: +15.5 puntos (hándicap teórico)",
+    "settled_utc": "2026-12-02T04:22:13.646987+00:00",
     "start_utc": "2026-12-02T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910071|team_rebounds": {
     "away": "NYK",
@@ -8647,11 +8650,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "HOU: +9.5 puntos (hándicap teórico)",
+    "settled_utc": "2026-12-02T04:22:13.646987+00:00",
     "start_utc": "2026-12-02T01:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910072|team_assists": {
     "away": "TOR",
