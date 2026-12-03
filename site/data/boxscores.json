@@ -6379,6 +6379,26 @@
       }
     }
   },
+  "401910084": {
+    "away": "MIN",
+    "home": "LAC",
+    "id": "401910084",
+    "retrieved_utc": "2026-12-03T08:58:42.447445+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-03T03:30:00+00:00",
+    "teams": {
+      "LAC": {
+        "assists": 28,
+        "rebounds": 49,
+        "threes": 16
+      },
+      "MIN": {
+        "assists": 24,
+        "rebounds": 46,
+        "threes": 15
+      }
+    }
+  },
   "401910085": {
     "away": "IND",
     "home": "ATL",

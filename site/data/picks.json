@@ -9717,12 +9717,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "LAC: UNDER 17.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-03T08:58:42.447445+00:00",
     "start_utc": "2026-12-03T03:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910084|total": {
     "away": "MIN",
