@@ -4523,9 +4523,9 @@
   },
   "401910084": {
     "away": "MIN",
-    "away_score": null,
+    "away_score": 124,
     "home": "LAC",
-    "home_score": null,
+    "home_score": 122,
     "id": "401910084",
     "logos": {
       "LAC": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
@@ -4533,7 +4533,7 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-03T03:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910085": {
     "away": "IND",
