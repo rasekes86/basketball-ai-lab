@@ -6419,6 +6419,46 @@
       }
     }
   },
+  "401910086": {
+    "away": "WAS",
+    "home": "MIA",
+    "id": "401910086",
+    "retrieved_utc": "2026-12-04T06:19:00.092647+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-04T00:30:00+00:00",
+    "teams": {
+      "MIA": {
+        "assists": 34,
+        "rebounds": 45,
+        "threes": 16
+      },
+      "WAS": {
+        "assists": 32,
+        "rebounds": 49,
+        "threes": 17
+      }
+    }
+  },
+  "401910087": {
+    "away": "CLE",
+    "home": "CHI",
+    "id": "401910087",
+    "retrieved_utc": "2026-12-04T06:19:00.092647+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-04T01:00:00+00:00",
+    "teams": {
+      "CHI": {
+        "assists": 23,
+        "rebounds": 49,
+        "threes": 16
+      },
+      "CLE": {
+        "assists": 24,
+        "rebounds": 46,
+        "threes": 12
+      }
+    }
+  },
   "401910088": {
     "away": "TOR",
     "home": "SAS",
