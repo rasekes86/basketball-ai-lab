@@ -6478,5 +6478,25 @@
         "threes": 8
       }
     }
+  },
+  "401910089": {
+    "away": "UTA",
+    "home": "POR",
+    "id": "401910089",
+    "retrieved_utc": "2026-12-04T11:07:42.141590+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-04T03:00:00+00:00",
+    "teams": {
+      "POR": {
+        "assists": 26,
+        "rebounds": 52,
+        "threes": 16
+      },
+      "UTA": {
+        "assists": 21,
+        "rebounds": 34,
+        "threes": 8
+      }
+    }
   }
 }

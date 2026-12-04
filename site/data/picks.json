@@ -10206,12 +10206,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "POR: OVER 19.5 asistencias del equipo (teórico)",
+    "settled_utc": "2026-12-04T11:07:42.141590+00:00",
     "start_utc": "2026-12-04T03:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910089|team_threes": {
     "away": "UTA",
@@ -10235,12 +10236,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "UTA: UNDER 17.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-04T11:07:42.141590+00:00",
     "start_utc": "2026-12-04T03:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401937096|team_assists": {
     "away": "PHX",
