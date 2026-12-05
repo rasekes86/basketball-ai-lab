@@ -1379,6 +1379,46 @@
       }
     }
   },
+  "401909450": {
+    "away": "PHI",
+    "home": "ATL",
+    "id": "401909450",
+    "retrieved_utc": "2026-12-05T14:40:34.025970+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-05T00:00:00+00:00",
+    "teams": {
+      "ATL": {
+        "assists": 29,
+        "rebounds": 49,
+        "threes": 8
+      },
+      "PHI": {
+        "assists": 25,
+        "rebounds": 32,
+        "threes": 10
+      }
+    }
+  },
+  "401909451": {
+    "away": "SAS",
+    "home": "DAL",
+    "id": "401909451",
+    "retrieved_utc": "2026-12-05T14:40:34.025970+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-05T02:30:00+00:00",
+    "teams": {
+      "DAL": {
+        "assists": 30,
+        "rebounds": 50,
+        "threes": 13
+      },
+      "SAS": {
+        "assists": 28,
+        "rebounds": 39,
+        "threes": 12
+      }
+    }
+  },
   "401909834": {
     "away": "ATL",
     "home": "ORL",

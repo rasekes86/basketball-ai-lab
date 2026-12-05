@@ -2770,11 +2770,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "ATL: +12.5 puntos (hándicap teórico)",
+    "settled_utc": "2026-12-05T14:40:34.025970+00:00",
     "start_utc": "2026-12-05T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401909450|team_assists": {
     "away": "PHI",
@@ -2798,12 +2799,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "PHI: UNDER 31.5 asistencias del equipo (teórico)",
+    "settled_utc": "2026-12-05T14:40:34.025970+00:00",
     "start_utc": "2026-12-05T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401909450|team_rebounds": {
     "away": "PHI",
@@ -2827,12 +2829,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "ATL: UNDER 53.5 rebotes del equipo (teórico)",
+    "settled_utc": "2026-12-05T14:40:34.025970+00:00",
     "start_utc": "2026-12-05T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401909451|handicap": {
     "away": "SAS",
@@ -2854,11 +2857,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "DAL: +15.5 puntos (hándicap teórico)",
+    "settled_utc": "2026-12-05T14:40:34.025970+00:00",
     "start_utc": "2026-12-05T02:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401909451|team_assists": {
     "away": "SAS",
@@ -2882,12 +2886,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "DAL: UNDER 31.5 asistencias del equipo (teórico)",
+    "settled_utc": "2026-12-05T14:40:34.025970+00:00",
     "start_utc": "2026-12-05T02:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401909451|total": {
     "away": "SAS",
@@ -2909,11 +2914,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 0,
     "retrospective": false,
     "selection": "UNDER 244.5 puntos (teórico)",
+    "settled_utc": "2026-12-05T14:40:34.025970+00:00",
     "start_utc": "2026-12-05T02:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "FALLO"
   },
   "401909452|handicap": {
     "away": "BOS",
