@@ -462,5 +462,63 @@
     "settled_utc": "2026-11-20T06:58:52.523382+00:00",
     "start_utc": "2026-11-20T01:00:00+00:00",
     "status": "ACIERTO"
+  },
+  "401937099|extra": {
+    "away": "WAS",
+    "bookmaker": "fanduel",
+    "captured_utc": "2026-12-06T01:15:40.193240+00:00",
+    "contract": {
+      "home_margin_line": 11.5,
+      "side": "away",
+      "type": "handicap"
+    },
+    "created_utc": "2026-12-06T01:15:40.193240+00:00",
+    "estimated_ev": 0.0511,
+    "event_id": "401937099",
+    "home": "NYK",
+    "id": "401937099|extra",
+    "market": "extra_spreads",
+    "model_version": "NBA_CONTEXT_V3_MARKET_GUARD",
+    "probability": 0.530874,
+    "provider": "The Odds API",
+    "quality": "NO_CALIBRADO",
+    "quote_event_id": "882987ed4060bb57d0b0e2304d93d5fd",
+    "quote_updated_utc": "2026-12-06T01:15:27+00:00",
+    "real_price": 1.98,
+    "real_price_status": "OFRECIDA_API_REGISTRADA",
+    "result": null,
+    "retrospective": false,
+    "selection": "WAS +11.5 puntos (hándicap)",
+    "start_utc": "2026-12-06T23:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401937101|extra": {
+    "away": "LAL",
+    "bookmaker": "betrivers",
+    "captured_utc": "2026-12-06T01:15:40.193240+00:00",
+    "contract": {
+      "home_margin_line": -2.5,
+      "side": "home",
+      "type": "handicap"
+    },
+    "created_utc": "2026-12-06T01:15:40.193240+00:00",
+    "estimated_ev": 0.0343,
+    "event_id": "401937101",
+    "home": "OKC",
+    "id": "401937101|extra",
+    "market": "extra_spreads",
+    "model_version": "NBA_CONTEXT_V3_MARKET_GUARD",
+    "probability": 0.535912,
+    "provider": "The Odds API",
+    "quality": "NO_CALIBRADO",
+    "quote_event_id": "4e4abcf8e47129e452d8e536f709a7bb",
+    "quote_updated_utc": "2026-12-06T01:15:08+00:00",
+    "real_price": 1.93,
+    "real_price_status": "OFRECIDA_API_REGISTRADA",
+    "result": null,
+    "retrospective": false,
+    "selection": "OKC +2.5 puntos (hándicap)",
+    "start_utc": "2026-12-07T00:00:00+00:00",
+    "status": "PENDIENTE"
   }
 }
