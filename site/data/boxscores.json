@@ -1419,6 +1419,46 @@
       }
     }
   },
+  "401909452": {
+    "away": "BOS",
+    "home": "DET",
+    "id": "401909452",
+    "retrieved_utc": "2026-12-06T14:40:02.453656+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-06T00:30:00+00:00",
+    "teams": {
+      "BOS": {
+        "assists": 27,
+        "rebounds": 46,
+        "threes": 11
+      },
+      "DET": {
+        "assists": 24,
+        "rebounds": 31,
+        "threes": 13
+      }
+    }
+  },
+  "401909453": {
+    "away": "MEM",
+    "home": "POR",
+    "id": "401909453",
+    "retrieved_utc": "2026-12-06T14:40:02.453656+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-06T03:00:00+00:00",
+    "teams": {
+      "MEM": {
+        "assists": 21,
+        "rebounds": 59,
+        "threes": 11
+      },
+      "POR": {
+        "assists": 19,
+        "rebounds": 44,
+        "threes": 15
+      }
+    }
+  },
   "401909834": {
     "away": "ATL",
     "home": "ORL",
