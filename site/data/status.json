@@ -4,9 +4,9 @@
   "boxscores_new": 0,
   "boxscores_unavailable": 0,
   "extras_archived": 18,
-  "extras_displayed": 144,
+  "extras_displayed": 147,
   "extras_evaluated": 15,
-  "extras_theoretical_archived": 128,
+  "extras_theoretical_archived": 131,
   "extras_theoretical_evaluated": 94,
   "extras_theoretical_hits": 61,
   "extras_unit_profit": -9.24,
@@ -222,8 +222,8 @@
   },
   "new_extras": 0,
   "new_settlements": 0,
-  "new_theoretical_extras": 0,
-  "new_top3_picks": 0,
+  "new_theoretical_extras": 3,
+  "new_top3_picks": 9,
   "new_voids": 0,
   "no_historical_repricing": true,
   "no_top3_reasons": {},
@@ -250,11 +250,11 @@
   "superseded_future_extras": 0,
   "superseded_future_top3": 0,
   "top3_accuracy": 0.8459,
-  "top3_archived": 459,
+  "top3_archived": 468,
   "top3_brier": 0.13984,
   "top3_evaluated": 357,
   "top3_hits": 302,
-  "top3_original_archived": 459,
+  "top3_original_archived": 468,
   "top3_promoted_to_additional": 0,
   "top3_theoretical_balance": {
     "by_market": {
@@ -303,6 +303,6 @@
     "total_staked_eur": 357.0
   },
   "top3_voided": 0,
-  "upcoming": 34,
-  "updated_utc": "2026-12-06T17:59:44.453402+00:00"
+  "upcoming": 35,
+  "updated_utc": "2026-12-06T22:03:35.804689+00:00"
 }
