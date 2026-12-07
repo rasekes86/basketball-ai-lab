@@ -6578,5 +6578,45 @@
         "threes": 8
       }
     }
+  },
+  "401937096": {
+    "away": "PHX",
+    "home": "HOU",
+    "id": "401937096",
+    "retrieved_utc": "2026-12-07T03:38:47.490167+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-06T20:30:00+00:00",
+    "teams": {
+      "HOU": {
+        "assists": 31,
+        "rebounds": 42,
+        "threes": 8
+      },
+      "PHX": {
+        "assists": 24,
+        "rebounds": 37,
+        "threes": 10
+      }
+    }
+  },
+  "401937097": {
+    "away": "MIL",
+    "home": "UTA",
+    "id": "401937097",
+    "retrieved_utc": "2026-12-07T03:38:47.490167+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-06T22:00:00+00:00",
+    "teams": {
+      "MIL": {
+        "assists": 25,
+        "rebounds": 41,
+        "threes": 15
+      },
+      "UTA": {
+        "assists": 35,
+        "rebounds": 45,
+        "threes": 12
+      }
+    }
   }
 }
