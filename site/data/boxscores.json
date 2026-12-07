@@ -6618,5 +6618,105 @@
         "threes": 12
       }
     }
+  },
+  "401937098": {
+    "away": "ORL",
+    "home": "CLE",
+    "id": "401937098",
+    "retrieved_utc": "2026-12-07T09:44:49.009422+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-06T23:00:00+00:00",
+    "teams": {
+      "CLE": {
+        "assists": 24,
+        "rebounds": 32,
+        "threes": 16
+      },
+      "ORL": {
+        "assists": 20,
+        "rebounds": 48,
+        "threes": 11
+      }
+    }
+  },
+  "401937099": {
+    "away": "WAS",
+    "home": "NYK",
+    "id": "401937099",
+    "retrieved_utc": "2026-12-07T09:44:49.009422+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-06T23:00:00+00:00",
+    "teams": {
+      "NYK": {
+        "assists": 26,
+        "rebounds": 39,
+        "threes": 13
+      },
+      "WAS": {
+        "assists": 27,
+        "rebounds": 42,
+        "threes": 11
+      }
+    }
+  },
+  "401937100": {
+    "away": "LAC",
+    "home": "MIN",
+    "id": "401937100",
+    "retrieved_utc": "2026-12-07T09:44:49.009422+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-07T00:00:00+00:00",
+    "teams": {
+      "LAC": {
+        "assists": 22,
+        "rebounds": 36,
+        "threes": 6
+      },
+      "MIN": {
+        "assists": 19,
+        "rebounds": 40,
+        "threes": 11
+      }
+    }
+  },
+  "401937101": {
+    "away": "LAL",
+    "home": "OKC",
+    "id": "401937101",
+    "retrieved_utc": "2026-12-07T09:44:49.009422+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-07T00:00:00+00:00",
+    "teams": {
+      "LAL": {
+        "assists": 28,
+        "rebounds": 43,
+        "threes": 17
+      },
+      "OKC": {
+        "assists": 30,
+        "rebounds": 48,
+        "threes": 14
+      }
+    }
+  },
+  "401937102": {
+    "away": "SAC",
+    "home": "DEN",
+    "id": "401937102",
+    "retrieved_utc": "2026-12-07T09:44:49.009422+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-07T02:00:00+00:00",
+    "teams": {
+      "DEN": {
+        "assists": 31,
+        "rebounds": 46,
+        "threes": 11
+      },
+      "SAC": {
+        "assists": 27,
+        "rebounds": 43,
+        "threes": 12
+      }
+    }
   }
 }
