@@ -6599,6 +6599,26 @@
       }
     }
   },
+  "401937080": {
+    "away": "SAS",
+    "home": "MEM",
+    "id": "401937080",
+    "retrieved_utc": "2026-12-09T19:23:36.892289+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-09T02:30:00+00:00",
+    "teams": {
+      "MEM": {
+        "assists": 21,
+        "rebounds": 51,
+        "threes": 10
+      },
+      "SAS": {
+        "assists": 24,
+        "rebounds": 48,
+        "threes": 15
+      }
+    }
+  },
   "401937096": {
     "away": "PHX",
     "home": "HOU",
