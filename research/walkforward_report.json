@@ -55,181 +55,181 @@
           "model_brier_matched": 0.121511
         },
         "2026-12": {
-          "accuracy": 0.86869,
-          "baseline_brier": 0.127222,
-          "baseline_matched": 99,
-          "brier": 0.130464,
+          "accuracy": 0.84783,
+          "baseline_brier": 0.138469,
+          "baseline_matched": 138,
+          "brier": 0.140597,
           "calibration": [
             {
               "bin": "60-80",
-              "games_unique": 33,
-              "n": 99,
-              "observed_frequency": 0.86869,
-              "predicted_mean": 0.7444
+              "games_unique": 46,
+              "n": 138,
+              "observed_frequency": 0.84783,
+              "predicted_mean": 0.74487
             }
           ],
-          "delta_brier_baseline_minus_model": -0.003243,
-          "ece": 0.124291,
-          "evaluated": 99,
+          "delta_brier_baseline_minus_model": -0.002128,
+          "ece": 0.102958,
+          "evaluated": 138,
           "evidence": "EXPLORATORIO_NO_VALIDADO",
-          "games_unique": 33,
-          "hits": 86,
-          "logloss": 0.437985,
-          "mean_probability": 0.7444,
-          "model_brier_matched": 0.130464
+          "games_unique": 46,
+          "hits": 117,
+          "logloss": 0.460122,
+          "mean_probability": 0.74487,
+          "model_brier_matched": 0.140597
         }
       },
       "by_market": {
         "handicap": {
-          "accuracy": 0.83673,
-          "baseline_brier": 0.146777,
-          "baseline_matched": 147,
-          "brier": 0.145644,
+          "accuracy": 0.82166,
+          "baseline_brier": 0.156376,
+          "baseline_matched": 157,
+          "brier": 0.153176,
           "calibration": [
             {
               "bin": "60-80",
-              "games_unique": 147,
-              "n": 147,
-              "observed_frequency": 0.83673,
-              "predicted_mean": 0.74311
+              "games_unique": 157,
+              "n": 157,
+              "observed_frequency": 0.82166,
+              "predicted_mean": 0.74312
             }
           ],
-          "delta_brier_baseline_minus_model": 0.001133,
-          "ece": 0.093622,
-          "evaluated": 147,
+          "delta_brier_baseline_minus_model": 0.003199,
+          "ece": 0.07854,
+          "evaluated": 157,
           "evidence": "EXPLORATORIO_NO_VALIDADO",
-          "games_unique": 147,
-          "hits": 123,
-          "logloss": 0.470978,
-          "mean_probability": 0.74311,
-          "model_brier_matched": 0.145644
+          "games_unique": 157,
+          "hits": 129,
+          "logloss": 0.487522,
+          "mean_probability": 0.74312,
+          "model_brier_matched": 0.153176
         },
         "team_assists": {
-          "accuracy": 0.90476,
-          "baseline_brier": 0.131585,
-          "baseline_matched": 147,
-          "brier": 0.110667,
+          "accuracy": 0.90132,
+          "baseline_brier": 0.131746,
+          "baseline_matched": 152,
+          "brier": 0.112339,
           "calibration": [
             {
               "bin": "60-80",
-              "games_unique": 147,
-              "n": 147,
-              "observed_frequency": 0.90476,
-              "predicted_mean": 0.74796
+              "games_unique": 152,
+              "n": 152,
+              "observed_frequency": 0.90132,
+              "predicted_mean": 0.74804
             }
           ],
-          "delta_brier_baseline_minus_model": 0.020918,
-          "ece": 0.156804,
-          "evaluated": 147,
+          "delta_brier_baseline_minus_model": 0.019407,
+          "ece": 0.153275,
+          "evaluated": 152,
           "evidence": "EXPLORATORIO_NO_VALIDADO",
-          "games_unique": 147,
-          "hits": 133,
-          "logloss": 0.393734,
-          "mean_probability": 0.74796,
-          "model_brier_matched": 0.110667
+          "games_unique": 152,
+          "hits": 137,
+          "logloss": 0.397384,
+          "mean_probability": 0.74804,
+          "model_brier_matched": 0.112339
         },
         "team_rebounds": {
-          "accuracy": 0.86567,
-          "baseline_brier": 0.144195,
-          "baseline_matched": 134,
-          "brier": 0.130901,
+          "accuracy": 0.87143,
+          "baseline_brier": 0.141407,
+          "baseline_matched": 140,
+          "brier": 0.12801,
           "calibration": [
             {
               "bin": "60-80",
-              "games_unique": 134,
-              "n": 134,
-              "observed_frequency": 0.86567,
-              "predicted_mean": 0.74624
+              "games_unique": 140,
+              "n": 140,
+              "observed_frequency": 0.87143,
+              "predicted_mean": 0.74632
             }
           ],
-          "delta_brier_baseline_minus_model": 0.013295,
-          "ece": 0.119428,
-          "evaluated": 134,
+          "delta_brier_baseline_minus_model": 0.013397,
+          "ece": 0.125104,
+          "evaluated": 140,
           "evidence": "EXPLORATORIO_NO_VALIDADO",
-          "games_unique": 134,
-          "hits": 116,
-          "logloss": 0.438491,
-          "mean_probability": 0.74624,
-          "model_brier_matched": 0.130901
+          "games_unique": 140,
+          "hits": 122,
+          "logloss": 0.432135,
+          "mean_probability": 0.74632,
+          "model_brier_matched": 0.12801
         },
         "team_threes": {
-          "accuracy": 0.89697,
-          "baseline_brier": 0.142112,
-          "baseline_matched": 165,
-          "brier": 0.115477,
+          "accuracy": 0.89535,
+          "baseline_brier": 0.140884,
+          "baseline_matched": 172,
+          "brier": 0.116331,
           "calibration": [
             {
               "bin": "60-80",
-              "games_unique": 165,
-              "n": 165,
-              "observed_frequency": 0.89697,
-              "predicted_mean": 0.74612
+              "games_unique": 172,
+              "n": 172,
+              "observed_frequency": 0.89535,
+              "predicted_mean": 0.74609
             }
           ],
-          "delta_brier_baseline_minus_model": 0.026635,
-          "ece": 0.150846,
-          "evaluated": 165,
+          "delta_brier_baseline_minus_model": 0.024554,
+          "ece": 0.149255,
+          "evaluated": 172,
           "evidence": "EXPLORATORIO_NO_VALIDADO",
-          "games_unique": 165,
-          "hits": 148,
-          "logloss": 0.404696,
-          "mean_probability": 0.74612,
-          "model_brier_matched": 0.115477
+          "games_unique": 172,
+          "hits": 154,
+          "logloss": 0.406592,
+          "mean_probability": 0.74609,
+          "model_brier_matched": 0.116331
         },
         "total": {
-          "accuracy": 0.90625,
-          "baseline_brier": 0.095145,
-          "baseline_matched": 160,
-          "brier": 0.111972,
+          "accuracy": 0.90058,
+          "baseline_brier": 0.098372,
+          "baseline_matched": 171,
+          "brier": 0.114734,
           "calibration": [
             {
               "bin": "60-80",
-              "games_unique": 160,
-              "n": 160,
-              "observed_frequency": 0.90625,
-              "predicted_mean": 0.74364
+              "games_unique": 171,
+              "n": 171,
+              "observed_frequency": 0.90058,
+              "predicted_mean": 0.74379
             }
           ],
-          "delta_brier_baseline_minus_model": -0.016827,
-          "ece": 0.16261,
-          "evaluated": 160,
+          "delta_brier_baseline_minus_model": -0.016362,
+          "ece": 0.156794,
+          "evaluated": 171,
           "evidence": "EXPLORATORIO_NO_VALIDADO",
-          "games_unique": 160,
-          "hits": 145,
-          "logloss": 0.397443,
-          "mean_probability": 0.74364,
-          "model_brier_matched": 0.111972
+          "games_unique": 171,
+          "hits": 154,
+          "logloss": 0.403487,
+          "mean_probability": 0.74379,
+          "model_brier_matched": 0.114734
         }
       },
       "exclusions": {
         "MUESTRA_INSUFICIENTE": 35,
         "SIN_HISTORICO_MINIMO": 43
       },
-      "games_selected": 329,
-      "games_with_forecasts": 251,
+      "games_selected": 342,
+      "games_with_forecasts": 264,
       "overall": {
-        "accuracy": 0.88313,
-        "baseline_brier": 0.131359,
-        "baseline_matched": 753,
-        "brier": 0.122427,
+        "accuracy": 0.87879,
+        "baseline_brier": 0.133115,
+        "baseline_matched": 792,
+        "brier": 0.124588,
         "calibration": [
           {
             "bin": "60-80",
-            "games_unique": 251,
-            "n": 753,
-            "observed_frequency": 0.88313,
-            "predicted_mean": 0.74539
+            "games_unique": 264,
+            "n": 792,
+            "observed_frequency": 0.87879,
+            "predicted_mean": 0.74542
           }
         ],
-        "delta_brier_baseline_minus_model": 0.008932,
-        "ece": 0.137747,
-        "evaluated": 753,
+        "delta_brier_baseline_minus_model": 0.008526,
+        "ece": 0.133367,
+        "evaluated": 792,
         "evidence": "EXPLORATORIO_NO_VALIDADO",
-        "games_unique": 251,
-        "hits": 665,
-        "logloss": 0.419968,
-        "mean_probability": 0.74539,
-        "model_brier_matched": 0.122427
+        "games_unique": 264,
+        "hits": 696,
+        "logloss": 0.424713,
+        "mean_probability": 0.74542,
+        "model_brier_matched": 0.124588
       },
       "rows": [
         {
@@ -15430,9 +15430,786 @@
           "result": 1,
           "selection": "MEM: OVER 9.5 triples del equipo (teórico)",
           "start_utc": "2026-12-06T03:00:00+00:00"
+        },
+        {
+          "baseline_n": 22,
+          "baseline_p": 0.78125,
+          "contract": {
+            "direction": "over",
+            "line": 37.5,
+            "stat": "rebounds",
+            "team": "HOU",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T20:25:00+00:00",
+          "event_id": "401937096",
+          "fold": "2026-12",
+          "market": "team_rebounds",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.753682,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "HOU: OVER 37.5 rebotes del equipo (teórico)",
+          "start_utc": "2026-12-06T20:30:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.761062,
+          "contract": {
+            "home_margin_line": -9.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-06T20:25:00+00:00",
+          "event_id": "401937096",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.749648,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "HOU: +9.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-06T20:30:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.825959,
+          "contract": {
+            "direction": "under",
+            "line": 244.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-06T20:25:00+00:00",
+          "event_id": "401937096",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.744082,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "UNDER 244.5 puntos (teórico)",
+          "start_utc": "2026-12-06T20:30:00+00:00"
+        },
+        {
+          "baseline_n": 23,
+          "baseline_p": 0.818182,
+          "contract": {
+            "direction": "under",
+            "line": 19.5,
+            "stat": "threes",
+            "team": "UTA",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T21:55:00+00:00",
+          "event_id": "401937097",
+          "fold": "2026-12",
+          "market": "team_threes",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.745422,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "UTA: UNDER 19.5 triples del equipo (teórico)",
+          "start_utc": "2026-12-06T22:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.825959,
+          "contract": {
+            "direction": "under",
+            "line": 244.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-06T21:55:00+00:00",
+          "event_id": "401937097",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.743169,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 0,
+          "selection": "UNDER 244.5 puntos (teórico)",
+          "start_utc": "2026-12-06T22:00:00+00:00"
+        },
+        {
+          "baseline_n": 23,
+          "baseline_p": 0.69697,
+          "contract": {
+            "direction": "under",
+            "line": 49.5,
+            "stat": "rebounds",
+            "team": "UTA",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T21:55:00+00:00",
+          "event_id": "401937097",
+          "fold": "2026-12",
+          "market": "team_rebounds",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.737524,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "UTA: UNDER 49.5 rebotes del equipo (teórico)",
+          "start_utc": "2026-12-06T22:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.825959,
+          "contract": {
+            "direction": "under",
+            "line": 244.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-06T22:55:00+00:00",
+          "event_id": "401937098",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.753151,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "UNDER 244.5 puntos (teórico)",
+          "start_utc": "2026-12-06T23:00:00+00:00"
+        },
+        {
+          "baseline_n": 20,
+          "baseline_p": 0.7,
+          "contract": {
+            "direction": "over",
+            "line": 11.5,
+            "stat": "threes",
+            "team": "ORL",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T22:55:00+00:00",
+          "event_id": "401937098",
+          "fold": "2026-12",
+          "market": "team_threes",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.750608,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 0,
+          "selection": "ORL: OVER 11.5 triples del equipo (teórico)",
+          "start_utc": "2026-12-06T23:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.820059,
+          "contract": {
+            "home_margin_line": -12.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-06T22:55:00+00:00",
+          "event_id": "401937098",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.745261,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 0,
+          "selection": "CLE: +12.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-06T23:00:00+00:00"
+        },
+        {
+          "baseline_n": 22,
+          "baseline_p": 0.65625,
+          "contract": {
+            "direction": "under",
+            "line": 49.5,
+            "stat": "rebounds",
+            "team": "NYK",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T22:55:00+00:00",
+          "event_id": "401937099",
+          "fold": "2026-12",
+          "market": "team_rebounds",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.751406,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "NYK: UNDER 49.5 rebotes del equipo (teórico)",
+          "start_utc": "2026-12-06T23:00:00+00:00"
+        },
+        {
+          "baseline_n": 22,
+          "baseline_p": 0.84375,
+          "contract": {
+            "direction": "under",
+            "line": 34.5,
+            "stat": "assists",
+            "team": "NYK",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T22:55:00+00:00",
+          "event_id": "401937099",
+          "fold": "2026-12",
+          "market": "team_assists",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.750442,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "NYK: UNDER 34.5 asistencias del equipo (teórico)",
+          "start_utc": "2026-12-06T23:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.825959,
+          "contract": {
+            "direction": "under",
+            "line": 244.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-06T22:55:00+00:00",
+          "event_id": "401937099",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.750384,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "UNDER 244.5 puntos (teórico)",
+          "start_utc": "2026-12-06T23:00:00+00:00"
+        },
+        {
+          "baseline_n": 23,
+          "baseline_p": 0.727273,
+          "contract": {
+            "direction": "under",
+            "line": 31.5,
+            "stat": "assists",
+            "team": "MIN",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T23:55:00+00:00",
+          "event_id": "401937100",
+          "fold": "2026-12",
+          "market": "team_assists",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.749564,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "MIN: UNDER 31.5 asistencias del equipo (teórico)",
+          "start_utc": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.861357,
+          "contract": {
+            "direction": "over",
+            "line": 204.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-06T23:55:00+00:00",
+          "event_id": "401937100",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.740846,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "OVER 204.5 puntos (teórico)",
+          "start_utc": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.666667,
+          "contract": {
+            "home_margin_line": -6.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-06T23:55:00+00:00",
+          "event_id": "401937100",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.734022,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "MIN: +6.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.861357,
+          "contract": {
+            "direction": "over",
+            "line": 204.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-06T23:55:00+00:00",
+          "event_id": "401937101",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.75177,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "OVER 204.5 puntos (teórico)",
+          "start_utc": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 22,
+          "baseline_p": 0.78125,
+          "contract": {
+            "direction": "under",
+            "line": 49.5,
+            "stat": "rebounds",
+            "team": "OKC",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T23:55:00+00:00",
+          "event_id": "401937101",
+          "fold": "2026-12",
+          "market": "team_rebounds",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.749377,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "OKC: UNDER 49.5 rebotes del equipo (teórico)",
+          "start_utc": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.820059,
+          "contract": {
+            "home_margin_line": -12.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-06T23:55:00+00:00",
+          "event_id": "401937101",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.747744,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "OKC: +12.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 330,
+          "baseline_p": 0.826471,
+          "contract": {
+            "direction": "under",
+            "line": 244.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-07T01:55:00+00:00",
+          "event_id": "401937102",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.739624,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "UNDER 244.5 puntos (teórico)",
+          "start_utc": "2026-12-07T02:00:00+00:00"
+        },
+        {
+          "baseline_n": 20,
+          "baseline_p": 0.766667,
+          "contract": {
+            "direction": "under",
+            "line": 15.5,
+            "stat": "threes",
+            "team": "DEN",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-07T01:55:00+00:00",
+          "event_id": "401937102",
+          "fold": "2026-12",
+          "market": "team_threes",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.738532,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "DEN: UNDER 15.5 triples del equipo (teórico)",
+          "start_utc": "2026-12-07T02:00:00+00:00"
+        },
+        {
+          "baseline_n": 330,
+          "baseline_p": 0.667647,
+          "contract": {
+            "home_margin_line": -6.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-07T01:55:00+00:00",
+          "event_id": "401937102",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.726846,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "DEN: +6.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-07T02:00:00+00:00"
+        },
+        {
+          "baseline_n": 21,
+          "baseline_p": 0.806452,
+          "contract": {
+            "direction": "over",
+            "line": 22.5,
+            "stat": "assists",
+            "team": "MIA",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-07T23:55:00+00:00",
+          "event_id": "401937103",
+          "fold": "2026-12",
+          "market": "team_assists",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.751893,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "MIA: OVER 22.5 asistencias del equipo (teórico)",
+          "start_utc": "2026-12-08T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 336,
+          "baseline_p": 0.820809,
+          "contract": {
+            "home_margin_line": -12.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-07T23:55:00+00:00",
+          "event_id": "401937103",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.743745,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "IND: +12.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-08T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 336,
+          "baseline_p": 0.791908,
+          "contract": {
+            "direction": "over",
+            "line": 209.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-07T23:55:00+00:00",
+          "event_id": "401937103",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.741392,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "OVER 209.5 puntos (teórico)",
+          "start_utc": "2026-12-08T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 20,
+          "baseline_p": 0.7,
+          "contract": {
+            "direction": "under",
+            "line": 49.5,
+            "stat": "rebounds",
+            "team": "CHA",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-08T00:25:00+00:00",
+          "event_id": "401937104",
+          "fold": "2026-12",
+          "market": "team_rebounds",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.751643,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "CHA: UNDER 49.5 rebotes del equipo (teórico)",
+          "start_utc": "2026-12-08T00:30:00+00:00"
+        },
+        {
+          "baseline_n": 21,
+          "baseline_p": 0.709677,
+          "contract": {
+            "direction": "under",
+            "line": 31.5,
+            "stat": "assists",
+            "team": "TOR",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-08T00:25:00+00:00",
+          "event_id": "401937104",
+          "fold": "2026-12",
+          "market": "team_assists",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.74809,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 0,
+          "selection": "TOR: UNDER 31.5 asistencias del equipo (teórico)",
+          "start_utc": "2026-12-08T00:30:00+00:00"
+        },
+        {
+          "baseline_n": 20,
+          "baseline_p": 0.733333,
+          "contract": {
+            "direction": "under",
+            "line": 17.5,
+            "stat": "threes",
+            "team": "CHA",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-08T00:25:00+00:00",
+          "event_id": "401937104",
+          "fold": "2026-12",
+          "market": "team_threes",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.739547,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "CHA: UNDER 17.5 triples del equipo (teórico)",
+          "start_utc": "2026-12-08T00:30:00+00:00"
+        },
+        {
+          "baseline_n": 336,
+          "baseline_p": 0.791908,
+          "contract": {
+            "direction": "over",
+            "line": 209.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-08T00:55:00+00:00",
+          "event_id": "401937105",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.753805,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 0,
+          "selection": "OVER 209.5 puntos (teórico)",
+          "start_utc": "2026-12-08T01:00:00+00:00"
+        },
+        {
+          "baseline_n": 21,
+          "baseline_p": 0.83871,
+          "contract": {
+            "direction": "over",
+            "line": 9.5,
+            "stat": "threes",
+            "team": "BKN",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-08T00:55:00+00:00",
+          "event_id": "401937105",
+          "fold": "2026-12",
+          "market": "team_threes",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.752099,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "BKN: OVER 9.5 triples del equipo (teórico)",
+          "start_utc": "2026-12-08T01:00:00+00:00"
+        },
+        {
+          "baseline_n": 336,
+          "baseline_p": 0.763006,
+          "contract": {
+            "home_margin_line": -9.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-08T00:55:00+00:00",
+          "event_id": "401937105",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.74457,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 0,
+          "selection": "CHI: +9.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-08T01:00:00+00:00"
+        },
+        {
+          "baseline_n": 21,
+          "baseline_p": 0.741935,
+          "contract": {
+            "direction": "over",
+            "line": 9.5,
+            "stat": "threes",
+            "team": "GSW",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-08T00:55:00+00:00",
+          "event_id": "401937106",
+          "fold": "2026-12",
+          "market": "team_threes",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.745091,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "GSW: OVER 9.5 triples del equipo (teórico)",
+          "start_utc": "2026-12-08T01:00:00+00:00"
+        },
+        {
+          "baseline_n": 336,
+          "baseline_p": 0.82659,
+          "contract": {
+            "direction": "under",
+            "line": 244.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-08T00:55:00+00:00",
+          "event_id": "401937106",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.742667,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "UNDER 244.5 puntos (teórico)",
+          "start_utc": "2026-12-08T01:00:00+00:00"
+        },
+        {
+          "baseline_n": 336,
+          "baseline_p": 0.820809,
+          "contract": {
+            "home_margin_line": -12.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-08T00:55:00+00:00",
+          "event_id": "401937106",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.740241,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "NOP: +12.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-08T01:00:00+00:00"
+        },
+        {
+          "baseline_n": 340,
+          "baseline_p": 0.82,
+          "contract": {
+            "home_margin_line": -12.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-08T23:55:00+00:00",
+          "event_id": "401937079",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.749785,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 0,
+          "selection": "ATL: +12.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-09T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 22,
+          "baseline_p": 0.71875,
+          "contract": {
+            "direction": "under",
+            "line": 53.5,
+            "stat": "rebounds",
+            "team": "ATL",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-08T23:55:00+00:00",
+          "event_id": "401937079",
+          "fold": "2026-12",
+          "market": "team_rebounds",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.74525,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "ATL: UNDER 53.5 rebotes del equipo (teórico)",
+          "start_utc": "2026-12-09T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 340,
+          "baseline_p": 0.762857,
+          "contract": {
+            "direction": "under",
+            "line": 239.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-08T23:55:00+00:00",
+          "event_id": "401937079",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.744867,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "UNDER 239.5 puntos (teórico)",
+          "start_utc": "2026-12-09T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 24,
+          "baseline_p": 0.794118,
+          "contract": {
+            "direction": "under",
+            "line": 34.5,
+            "stat": "assists",
+            "team": "MEM",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-09T02:25:00+00:00",
+          "event_id": "401937080",
+          "fold": "2026-12",
+          "market": "team_assists",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.752493,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "MEM: UNDER 34.5 asistencias del equipo (teórico)",
+          "start_utc": "2026-12-09T02:30:00+00:00"
+        },
+        {
+          "baseline_n": 340,
+          "baseline_p": 0.82,
+          "contract": {
+            "home_margin_line": -12.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-09T02:25:00+00:00",
+          "event_id": "401937080",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.749824,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 0,
+          "selection": "MEM: +12.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-09T02:30:00+00:00"
+        },
+        {
+          "baseline_n": 24,
+          "baseline_p": 0.794118,
+          "contract": {
+            "direction": "under",
+            "line": 17.5,
+            "stat": "threes",
+            "team": "SAS",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-09T02:25:00+00:00",
+          "event_id": "401937080",
+          "fold": "2026-12",
+          "market": "team_threes",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.746427,
+          "quality": "RECONSTRUIDO_NO_VERIFICADO_AS_OF",
+          "result": 1,
+          "selection": "SAS: UNDER 17.5 triples del equipo (teórico)",
+          "start_utc": "2026-12-09T02:30:00+00:00"
         }
       ],
-      "stat_snapshots_later_than_T_encountered": 21192,
+      "stat_snapshots_later_than_T_encountered": 21193,
       "status": "RETROSPECTIVO_EXPLORATORIO_NO_PROSPECTIVO"
     },
     "strict_captured": {
@@ -15500,150 +16277,150 @@
           "model_brier_matched": 0.14399
         },
         "2026-12": {
-          "accuracy": 0.86869,
-          "baseline_brier": 0.127222,
-          "baseline_matched": 99,
-          "brier": 0.130464,
+          "accuracy": 0.84783,
+          "baseline_brier": 0.138469,
+          "baseline_matched": 138,
+          "brier": 0.140597,
           "calibration": [
             {
               "bin": "60-80",
-              "games_unique": 33,
-              "n": 99,
-              "observed_frequency": 0.86869,
-              "predicted_mean": 0.7444
+              "games_unique": 46,
+              "n": 138,
+              "observed_frequency": 0.84783,
+              "predicted_mean": 0.74487
             }
           ],
-          "delta_brier_baseline_minus_model": -0.003243,
-          "ece": 0.124291,
-          "evaluated": 99,
+          "delta_brier_baseline_minus_model": -0.002128,
+          "ece": 0.102958,
+          "evaluated": 138,
           "evidence": "EXPLORATORIO_NO_VALIDADO",
-          "games_unique": 33,
-          "hits": 86,
-          "logloss": 0.437985,
-          "mean_probability": 0.7444,
-          "model_brier_matched": 0.130464
+          "games_unique": 46,
+          "hits": 117,
+          "logloss": 0.460122,
+          "mean_probability": 0.74487,
+          "model_brier_matched": 0.140597
         }
       },
       "by_market": {
         "handicap": {
-          "accuracy": 0.84343,
-          "baseline_brier": 0.142419,
-          "baseline_matched": 198,
-          "brier": 0.143368,
+          "accuracy": 0.83173,
+          "baseline_brier": 0.149874,
+          "baseline_matched": 208,
+          "brier": 0.149163,
           "calibration": [
             {
               "bin": "60-80",
-              "games_unique": 198,
-              "n": 198,
-              "observed_frequency": 0.84343,
-              "predicted_mean": 0.74025
+              "games_unique": 208,
+              "n": 208,
+              "observed_frequency": 0.83173,
+              "predicted_mean": 0.74039
             }
           ],
-          "delta_brier_baseline_minus_model": -0.000949,
-          "ece": 0.103187,
-          "evaluated": 198,
+          "delta_brier_baseline_minus_model": 0.000711,
+          "ece": 0.091343,
+          "evaluated": 208,
           "evidence": "EXPLORATORIO_NO_VALIDADO",
-          "games_unique": 198,
-          "hits": 167,
-          "logloss": 0.466392,
-          "mean_probability": 0.74025,
-          "model_brier_matched": 0.143368
+          "games_unique": 208,
+          "hits": 173,
+          "logloss": 0.479101,
+          "mean_probability": 0.74039,
+          "model_brier_matched": 0.149163
         },
         "team_assists": {
-          "accuracy": 0.90541,
-          "baseline_brier": 0.123246,
-          "baseline_matched": 74,
-          "brier": 0.110675,
+          "accuracy": 0.89873,
+          "baseline_brier": 0.124082,
+          "baseline_matched": 79,
+          "brier": 0.113891,
           "calibration": [
             {
               "bin": "60-80",
-              "games_unique": 74,
-              "n": 74,
-              "observed_frequency": 0.90541,
-              "predicted_mean": 0.74804
+              "games_unique": 79,
+              "n": 79,
+              "observed_frequency": 0.89873,
+              "predicted_mean": 0.74819
             }
           ],
-          "delta_brier_baseline_minus_model": 0.01257,
-          "ece": 0.157366,
-          "evaluated": 74,
+          "delta_brier_baseline_minus_model": 0.01019,
+          "ece": 0.150539,
+          "evaluated": 79,
           "evidence": "EXPLORATORIO_NO_VALIDADO",
-          "games_unique": 74,
-          "hits": 67,
-          "logloss": 0.393897,
-          "mean_probability": 0.74804,
-          "model_brier_matched": 0.110675
+          "games_unique": 79,
+          "hits": 71,
+          "logloss": 0.40091,
+          "mean_probability": 0.74819,
+          "model_brier_matched": 0.113891
         },
         "team_rebounds": {
-          "accuracy": 0.875,
-          "baseline_brier": 0.132536,
-          "baseline_matched": 64,
-          "brier": 0.125737,
+          "accuracy": 0.88571,
+          "baseline_brier": 0.127959,
+          "baseline_matched": 70,
+          "brier": 0.120399,
           "calibration": [
             {
               "bin": "60-80",
-              "games_unique": 64,
-              "n": 64,
-              "observed_frequency": 0.875,
-              "predicted_mean": 0.74614
+              "games_unique": 70,
+              "n": 70,
+              "observed_frequency": 0.88571,
+              "predicted_mean": 0.74632
             }
           ],
-          "delta_brier_baseline_minus_model": 0.006799,
-          "ece": 0.128856,
-          "evaluated": 64,
+          "delta_brier_baseline_minus_model": 0.00756,
+          "ece": 0.139399,
+          "evaluated": 70,
           "evidence": "EXPLORATORIO_NO_VALIDADO",
-          "games_unique": 64,
-          "hits": 56,
-          "logloss": 0.426935,
-          "mean_probability": 0.74614,
-          "model_brier_matched": 0.125737
+          "games_unique": 70,
+          "hits": 62,
+          "logloss": 0.415214,
+          "mean_probability": 0.74632,
+          "model_brier_matched": 0.120399
         },
         "team_threes": {
-          "accuracy": 0.85,
-          "baseline_brier": 0.149074,
-          "baseline_matched": 80,
-          "brier": 0.138567,
+          "accuracy": 0.85057,
+          "baseline_brier": 0.146086,
+          "baseline_matched": 87,
+          "brier": 0.138397,
           "calibration": [
             {
               "bin": "60-80",
-              "games_unique": 80,
-              "n": 80,
-              "observed_frequency": 0.85,
-              "predicted_mean": 0.7456
+              "games_unique": 87,
+              "n": 87,
+              "observed_frequency": 0.85057,
+              "predicted_mean": 0.74558
             }
           ],
-          "delta_brier_baseline_minus_model": 0.010507,
-          "ece": 0.104403,
-          "evaluated": 80,
+          "delta_brier_baseline_minus_model": 0.00769,
+          "ece": 0.104995,
+          "evaluated": 87,
           "evidence": "EXPLORATORIO_NO_VALIDADO",
-          "games_unique": 80,
-          "hits": 68,
-          "logloss": 0.455257,
-          "mean_probability": 0.7456,
-          "model_brier_matched": 0.138567
+          "games_unique": 87,
+          "hits": 74,
+          "logloss": 0.454937,
+          "mean_probability": 0.74558,
+          "model_brier_matched": 0.138397
         },
         "total": {
-          "accuracy": 0.88293,
-          "baseline_brier": 0.111097,
-          "baseline_matched": 205,
-          "brier": 0.1235,
+          "accuracy": 0.87963,
+          "baseline_brier": 0.112839,
+          "baseline_matched": 216,
+          "brier": 0.1251,
           "calibration": [
             {
               "bin": "60-80",
-              "games_unique": 205,
-              "n": 205,
-              "observed_frequency": 0.88293,
-              "predicted_mean": 0.74144
+              "games_unique": 216,
+              "n": 216,
+              "observed_frequency": 0.87963,
+              "predicted_mean": 0.74167
             }
           ],
-          "delta_brier_baseline_minus_model": -0.012403,
-          "ece": 0.141485,
-          "evaluated": 205,
+          "delta_brier_baseline_minus_model": -0.012261,
+          "ece": 0.137956,
+          "evaluated": 216,
           "evidence": "EXPLORATORIO_NO_VALIDADO",
-          "games_unique": 205,
-          "hits": 181,
-          "logloss": 0.422717,
-          "mean_probability": 0.74144,
-          "model_brier_matched": 0.1235
+          "games_unique": 216,
+          "hits": 190,
+          "logloss": 0.426215,
+          "mean_probability": 0.74167,
+          "model_brier_matched": 0.1251
         },
         "winner": {
           "accuracy": 0.6962,
@@ -15681,13 +16458,13 @@
         "MUESTRA_INSUFICIENTE": 35,
         "SIN_HISTORICO_MINIMO": 43
       },
-      "games_selected": 329,
-      "games_with_forecasts": 251,
+      "games_selected": 342,
+      "games_with_forecasts": 264,
       "overall": {
-        "accuracy": 0.84857,
-        "baseline_brier": 0.142786,
-        "baseline_matched": 700,
-        "brier": 0.140607,
+        "accuracy": 0.84574,
+        "baseline_brier": 0.144064,
+        "baseline_matched": 739,
+        "brier": 0.141964,
         "calibration": [
           {
             "bin": "40-60",
@@ -15698,21 +16475,21 @@
           },
           {
             "bin": "60-80",
-            "games_unique": 251,
-            "n": 654,
-            "observed_frequency": 0.86086,
-            "predicted_mean": 0.73719
+            "games_unique": 264,
+            "n": 693,
+            "observed_frequency": 0.85714,
+            "predicted_mean": 0.73769
           }
         ],
-        "delta_brier_baseline_minus_model": 0.002179,
-        "ece": 0.121987,
-        "evaluated": 700,
+        "delta_brier_baseline_minus_model": 0.002101,
+        "ece": 0.118125,
+        "evaluated": 739,
         "evidence": "EXPLORATORIO_NO_VALIDADO",
-        "games_unique": 251,
-        "hits": 594,
-        "logloss": 0.459835,
-        "mean_probability": 0.72658,
-        "model_brier_matched": 0.140607
+        "games_unique": 264,
+        "hits": 625,
+        "logloss": 0.462816,
+        "mean_probability": 0.72761,
+        "model_brier_matched": 0.141964
       },
       "rows": [
         {
@@ -29371,9 +30148,786 @@
           "result": 1,
           "selection": "MEM: OVER 9.5 triples del equipo (teórico)",
           "start_utc": "2026-12-06T03:00:00+00:00"
+        },
+        {
+          "baseline_n": 22,
+          "baseline_p": 0.78125,
+          "contract": {
+            "direction": "over",
+            "line": 37.5,
+            "stat": "rebounds",
+            "team": "HOU",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T20:25:00+00:00",
+          "event_id": "401937096",
+          "fold": "2026-12",
+          "market": "team_rebounds",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.753682,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "HOU: OVER 37.5 rebotes del equipo (teórico)",
+          "start_utc": "2026-12-06T20:30:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.761062,
+          "contract": {
+            "home_margin_line": -9.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-06T20:25:00+00:00",
+          "event_id": "401937096",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.749648,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "HOU: +9.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-06T20:30:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.825959,
+          "contract": {
+            "direction": "under",
+            "line": 244.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-06T20:25:00+00:00",
+          "event_id": "401937096",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.744082,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "UNDER 244.5 puntos (teórico)",
+          "start_utc": "2026-12-06T20:30:00+00:00"
+        },
+        {
+          "baseline_n": 23,
+          "baseline_p": 0.818182,
+          "contract": {
+            "direction": "under",
+            "line": 19.5,
+            "stat": "threes",
+            "team": "UTA",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T21:55:00+00:00",
+          "event_id": "401937097",
+          "fold": "2026-12",
+          "market": "team_threes",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.745422,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "UTA: UNDER 19.5 triples del equipo (teórico)",
+          "start_utc": "2026-12-06T22:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.825959,
+          "contract": {
+            "direction": "under",
+            "line": 244.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-06T21:55:00+00:00",
+          "event_id": "401937097",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.743169,
+          "quality": "CAPTURA_AS_OF",
+          "result": 0,
+          "selection": "UNDER 244.5 puntos (teórico)",
+          "start_utc": "2026-12-06T22:00:00+00:00"
+        },
+        {
+          "baseline_n": 23,
+          "baseline_p": 0.69697,
+          "contract": {
+            "direction": "under",
+            "line": 49.5,
+            "stat": "rebounds",
+            "team": "UTA",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T21:55:00+00:00",
+          "event_id": "401937097",
+          "fold": "2026-12",
+          "market": "team_rebounds",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.737524,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "UTA: UNDER 49.5 rebotes del equipo (teórico)",
+          "start_utc": "2026-12-06T22:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.825959,
+          "contract": {
+            "direction": "under",
+            "line": 244.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-06T22:55:00+00:00",
+          "event_id": "401937098",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.753151,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "UNDER 244.5 puntos (teórico)",
+          "start_utc": "2026-12-06T23:00:00+00:00"
+        },
+        {
+          "baseline_n": 20,
+          "baseline_p": 0.7,
+          "contract": {
+            "direction": "over",
+            "line": 11.5,
+            "stat": "threes",
+            "team": "ORL",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T22:55:00+00:00",
+          "event_id": "401937098",
+          "fold": "2026-12",
+          "market": "team_threes",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.750608,
+          "quality": "CAPTURA_AS_OF",
+          "result": 0,
+          "selection": "ORL: OVER 11.5 triples del equipo (teórico)",
+          "start_utc": "2026-12-06T23:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.820059,
+          "contract": {
+            "home_margin_line": -12.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-06T22:55:00+00:00",
+          "event_id": "401937098",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.745261,
+          "quality": "CAPTURA_AS_OF",
+          "result": 0,
+          "selection": "CLE: +12.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-06T23:00:00+00:00"
+        },
+        {
+          "baseline_n": 22,
+          "baseline_p": 0.65625,
+          "contract": {
+            "direction": "under",
+            "line": 49.5,
+            "stat": "rebounds",
+            "team": "NYK",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T22:55:00+00:00",
+          "event_id": "401937099",
+          "fold": "2026-12",
+          "market": "team_rebounds",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.751406,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "NYK: UNDER 49.5 rebotes del equipo (teórico)",
+          "start_utc": "2026-12-06T23:00:00+00:00"
+        },
+        {
+          "baseline_n": 22,
+          "baseline_p": 0.84375,
+          "contract": {
+            "direction": "under",
+            "line": 34.5,
+            "stat": "assists",
+            "team": "NYK",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T22:55:00+00:00",
+          "event_id": "401937099",
+          "fold": "2026-12",
+          "market": "team_assists",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.750442,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "NYK: UNDER 34.5 asistencias del equipo (teórico)",
+          "start_utc": "2026-12-06T23:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.825959,
+          "contract": {
+            "direction": "under",
+            "line": 244.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-06T22:55:00+00:00",
+          "event_id": "401937099",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.750384,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "UNDER 244.5 puntos (teórico)",
+          "start_utc": "2026-12-06T23:00:00+00:00"
+        },
+        {
+          "baseline_n": 23,
+          "baseline_p": 0.727273,
+          "contract": {
+            "direction": "under",
+            "line": 31.5,
+            "stat": "assists",
+            "team": "MIN",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T23:55:00+00:00",
+          "event_id": "401937100",
+          "fold": "2026-12",
+          "market": "team_assists",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.749564,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "MIN: UNDER 31.5 asistencias del equipo (teórico)",
+          "start_utc": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.861357,
+          "contract": {
+            "direction": "over",
+            "line": 204.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-06T23:55:00+00:00",
+          "event_id": "401937100",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.740846,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "OVER 204.5 puntos (teórico)",
+          "start_utc": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.666667,
+          "contract": {
+            "home_margin_line": -6.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-06T23:55:00+00:00",
+          "event_id": "401937100",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.734022,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "MIN: +6.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.861357,
+          "contract": {
+            "direction": "over",
+            "line": 204.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-06T23:55:00+00:00",
+          "event_id": "401937101",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.75177,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "OVER 204.5 puntos (teórico)",
+          "start_utc": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 22,
+          "baseline_p": 0.78125,
+          "contract": {
+            "direction": "under",
+            "line": 49.5,
+            "stat": "rebounds",
+            "team": "OKC",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-06T23:55:00+00:00",
+          "event_id": "401937101",
+          "fold": "2026-12",
+          "market": "team_rebounds",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.749377,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "OKC: UNDER 49.5 rebotes del equipo (teórico)",
+          "start_utc": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 329,
+          "baseline_p": 0.820059,
+          "contract": {
+            "home_margin_line": -12.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-06T23:55:00+00:00",
+          "event_id": "401937101",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.747744,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "OKC: +12.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 330,
+          "baseline_p": 0.826471,
+          "contract": {
+            "direction": "under",
+            "line": 244.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-07T01:55:00+00:00",
+          "event_id": "401937102",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.739624,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "UNDER 244.5 puntos (teórico)",
+          "start_utc": "2026-12-07T02:00:00+00:00"
+        },
+        {
+          "baseline_n": 20,
+          "baseline_p": 0.766667,
+          "contract": {
+            "direction": "under",
+            "line": 15.5,
+            "stat": "threes",
+            "team": "DEN",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-07T01:55:00+00:00",
+          "event_id": "401937102",
+          "fold": "2026-12",
+          "market": "team_threes",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.738532,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "DEN: UNDER 15.5 triples del equipo (teórico)",
+          "start_utc": "2026-12-07T02:00:00+00:00"
+        },
+        {
+          "baseline_n": 330,
+          "baseline_p": 0.667647,
+          "contract": {
+            "home_margin_line": -6.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-07T01:55:00+00:00",
+          "event_id": "401937102",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.726846,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "DEN: +6.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-07T02:00:00+00:00"
+        },
+        {
+          "baseline_n": 21,
+          "baseline_p": 0.806452,
+          "contract": {
+            "direction": "over",
+            "line": 22.5,
+            "stat": "assists",
+            "team": "MIA",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-07T23:55:00+00:00",
+          "event_id": "401937103",
+          "fold": "2026-12",
+          "market": "team_assists",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.751893,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "MIA: OVER 22.5 asistencias del equipo (teórico)",
+          "start_utc": "2026-12-08T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 336,
+          "baseline_p": 0.820809,
+          "contract": {
+            "home_margin_line": -12.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-07T23:55:00+00:00",
+          "event_id": "401937103",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.743745,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "IND: +12.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-08T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 336,
+          "baseline_p": 0.791908,
+          "contract": {
+            "direction": "over",
+            "line": 209.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-07T23:55:00+00:00",
+          "event_id": "401937103",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.741392,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "OVER 209.5 puntos (teórico)",
+          "start_utc": "2026-12-08T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 20,
+          "baseline_p": 0.7,
+          "contract": {
+            "direction": "under",
+            "line": 49.5,
+            "stat": "rebounds",
+            "team": "CHA",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-08T00:25:00+00:00",
+          "event_id": "401937104",
+          "fold": "2026-12",
+          "market": "team_rebounds",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.751643,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "CHA: UNDER 49.5 rebotes del equipo (teórico)",
+          "start_utc": "2026-12-08T00:30:00+00:00"
+        },
+        {
+          "baseline_n": 21,
+          "baseline_p": 0.709677,
+          "contract": {
+            "direction": "under",
+            "line": 31.5,
+            "stat": "assists",
+            "team": "TOR",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-08T00:25:00+00:00",
+          "event_id": "401937104",
+          "fold": "2026-12",
+          "market": "team_assists",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.74809,
+          "quality": "CAPTURA_AS_OF",
+          "result": 0,
+          "selection": "TOR: UNDER 31.5 asistencias del equipo (teórico)",
+          "start_utc": "2026-12-08T00:30:00+00:00"
+        },
+        {
+          "baseline_n": 20,
+          "baseline_p": 0.733333,
+          "contract": {
+            "direction": "under",
+            "line": 17.5,
+            "stat": "threes",
+            "team": "CHA",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-08T00:25:00+00:00",
+          "event_id": "401937104",
+          "fold": "2026-12",
+          "market": "team_threes",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.739547,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "CHA: UNDER 17.5 triples del equipo (teórico)",
+          "start_utc": "2026-12-08T00:30:00+00:00"
+        },
+        {
+          "baseline_n": 336,
+          "baseline_p": 0.791908,
+          "contract": {
+            "direction": "over",
+            "line": 209.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-08T00:55:00+00:00",
+          "event_id": "401937105",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.753805,
+          "quality": "CAPTURA_AS_OF",
+          "result": 0,
+          "selection": "OVER 209.5 puntos (teórico)",
+          "start_utc": "2026-12-08T01:00:00+00:00"
+        },
+        {
+          "baseline_n": 21,
+          "baseline_p": 0.83871,
+          "contract": {
+            "direction": "over",
+            "line": 9.5,
+            "stat": "threes",
+            "team": "BKN",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-08T00:55:00+00:00",
+          "event_id": "401937105",
+          "fold": "2026-12",
+          "market": "team_threes",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.752099,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "BKN: OVER 9.5 triples del equipo (teórico)",
+          "start_utc": "2026-12-08T01:00:00+00:00"
+        },
+        {
+          "baseline_n": 336,
+          "baseline_p": 0.763006,
+          "contract": {
+            "home_margin_line": -9.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-08T00:55:00+00:00",
+          "event_id": "401937105",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.74457,
+          "quality": "CAPTURA_AS_OF",
+          "result": 0,
+          "selection": "CHI: +9.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-08T01:00:00+00:00"
+        },
+        {
+          "baseline_n": 21,
+          "baseline_p": 0.741935,
+          "contract": {
+            "direction": "over",
+            "line": 9.5,
+            "stat": "threes",
+            "team": "GSW",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-08T00:55:00+00:00",
+          "event_id": "401937106",
+          "fold": "2026-12",
+          "market": "team_threes",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.745091,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "GSW: OVER 9.5 triples del equipo (teórico)",
+          "start_utc": "2026-12-08T01:00:00+00:00"
+        },
+        {
+          "baseline_n": 336,
+          "baseline_p": 0.82659,
+          "contract": {
+            "direction": "under",
+            "line": 244.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-08T00:55:00+00:00",
+          "event_id": "401937106",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.742667,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "UNDER 244.5 puntos (teórico)",
+          "start_utc": "2026-12-08T01:00:00+00:00"
+        },
+        {
+          "baseline_n": 336,
+          "baseline_p": 0.820809,
+          "contract": {
+            "home_margin_line": -12.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-08T00:55:00+00:00",
+          "event_id": "401937106",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.740241,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "NOP: +12.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-08T01:00:00+00:00"
+        },
+        {
+          "baseline_n": 340,
+          "baseline_p": 0.82,
+          "contract": {
+            "home_margin_line": -12.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-08T23:55:00+00:00",
+          "event_id": "401937079",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.749785,
+          "quality": "CAPTURA_AS_OF",
+          "result": 0,
+          "selection": "ATL: +12.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-09T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 22,
+          "baseline_p": 0.71875,
+          "contract": {
+            "direction": "under",
+            "line": 53.5,
+            "stat": "rebounds",
+            "team": "ATL",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-08T23:55:00+00:00",
+          "event_id": "401937079",
+          "fold": "2026-12",
+          "market": "team_rebounds",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.74525,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "ATL: UNDER 53.5 rebotes del equipo (teórico)",
+          "start_utc": "2026-12-09T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 340,
+          "baseline_p": 0.762857,
+          "contract": {
+            "direction": "under",
+            "line": 239.5,
+            "type": "total"
+          },
+          "decision_utc": "2026-12-08T23:55:00+00:00",
+          "event_id": "401937079",
+          "fold": "2026-12",
+          "market": "total",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.744867,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "UNDER 239.5 puntos (teórico)",
+          "start_utc": "2026-12-09T00:00:00+00:00"
+        },
+        {
+          "baseline_n": 24,
+          "baseline_p": 0.794118,
+          "contract": {
+            "direction": "under",
+            "line": 34.5,
+            "stat": "assists",
+            "team": "MEM",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-09T02:25:00+00:00",
+          "event_id": "401937080",
+          "fold": "2026-12",
+          "market": "team_assists",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.752493,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "MEM: UNDER 34.5 asistencias del equipo (teórico)",
+          "start_utc": "2026-12-09T02:30:00+00:00"
+        },
+        {
+          "baseline_n": 340,
+          "baseline_p": 0.82,
+          "contract": {
+            "home_margin_line": -12.5,
+            "side": "home",
+            "type": "handicap"
+          },
+          "decision_utc": "2026-12-09T02:25:00+00:00",
+          "event_id": "401937080",
+          "fold": "2026-12",
+          "market": "handicap",
+          "model": "ROLLING_POINTS_CONTEXT_V3",
+          "p": 0.749824,
+          "quality": "CAPTURA_AS_OF",
+          "result": 0,
+          "selection": "MEM: +12.5 puntos (hándicap teórico)",
+          "start_utc": "2026-12-09T02:30:00+00:00"
+        },
+        {
+          "baseline_n": 24,
+          "baseline_p": 0.794118,
+          "contract": {
+            "direction": "under",
+            "line": 17.5,
+            "stat": "threes",
+            "team": "SAS",
+            "type": "team_stat"
+          },
+          "decision_utc": "2026-12-09T02:25:00+00:00",
+          "event_id": "401937080",
+          "fold": "2026-12",
+          "market": "team_threes",
+          "model": "ROLLING_TEAM_STATS_V2",
+          "p": 0.746427,
+          "quality": "CAPTURA_AS_OF",
+          "result": 1,
+          "selection": "SAS: UNDER 17.5 triples del equipo (teórico)",
+          "start_utc": "2026-12-09T02:30:00+00:00"
         }
       ],
-      "stat_snapshots_later_than_T_encountered": 21192,
+      "stat_snapshots_later_than_T_encountered": 21193,
       "status": "RETROSPECTIVO_EXPLORATORIO_NO_PROSPECTIVO"
     }
   },

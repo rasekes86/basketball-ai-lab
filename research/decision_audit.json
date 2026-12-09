@@ -1,0 +1,314 @@
+{
+  "version": "nba-decision-audit-v4.0",
+  "as_of_utc": "2026-12-09T23:20:58.027808+00:00",
+  "archive_originals_unchanged": true,
+  "auto_promote": false,
+  "top3": {
+    "archived": 519,
+    "valid_settled": 396,
+    "excluded_or_pending": 123,
+    "overall": {
+      "n": 396,
+      "games": 132,
+      "hit_rate_pct": 84.6,
+      "mean_p_pct": 75.28,
+      "brier": 0.139904,
+      "logloss": 0.459094,
+      "calibration_gap_pp": 9.32
+    },
+    "by_market": {
+      "handicap": {
+        "metrics": {
+          "n": 77,
+          "games": 77,
+          "hit_rate_pct": 81.82,
+          "mean_p_pct": 75.29,
+          "brier": 0.158529,
+          "logloss": 0.502957,
+          "calibration_gap_pp": 6.53
+        },
+        "bins": [
+          {
+            "band": "60-80",
+            "n": 71,
+            "games": 71,
+            "hit_rate_pct": 83.1,
+            "mean_p_pct": 74.45,
+            "brier": 0.149689,
+            "logloss": 0.480361,
+            "calibration_gap_pp": 8.65
+          },
+          {
+            "band": "80-100",
+            "n": 6,
+            "games": 6,
+            "hit_rate_pct": 66.67,
+            "mean_p_pct": 85.25,
+            "brier": 0.263136,
+            "logloss": 0.770338,
+            "calibration_gap_pp": -18.58
+          }
+        ]
+      },
+      "team_assists": {
+        "metrics": {
+          "n": 71,
+          "games": 71,
+          "hit_rate_pct": 88.73,
+          "mean_p_pct": 75.78,
+          "brier": 0.11831,
+          "logloss": 0.411145,
+          "calibration_gap_pp": 12.96
+        },
+        "bins": [
+          {
+            "band": "40-60",
+            "n": 2,
+            "games": 2,
+            "hit_rate_pct": 50.0,
+            "mean_p_pct": 57.79,
+            "brier": 0.265684,
+            "logloss": 0.725154,
+            "calibration_gap_pp": -7.79
+          },
+          {
+            "band": "60-80",
+            "n": 59,
+            "games": 59,
+            "hit_rate_pct": 91.53,
+            "mean_p_pct": 74.68,
+            "brier": 0.105449,
+            "logloss": 0.382278,
+            "calibration_gap_pp": 16.84
+          },
+          {
+            "band": "80-100",
+            "n": 10,
+            "games": 10,
+            "hit_rate_pct": 80.0,
+            "mean_p_pct": 85.82,
+            "brier": 0.164712,
+            "logloss": 0.51866,
+            "calibration_gap_pp": -5.82
+          }
+        ]
+      },
+      "team_rebounds": {
+        "metrics": {
+          "n": 73,
+          "games": 73,
+          "hit_rate_pct": 89.04,
+          "mean_p_pct": 74.82,
+          "brier": 0.121162,
+          "logloss": 0.418343,
+          "calibration_gap_pp": 14.22
+        },
+        "bins": [
+          {
+            "band": "40-60",
+            "n": 1,
+            "games": 1,
+            "hit_rate_pct": 100.0,
+            "mean_p_pct": 57.12,
+            "brier": 0.183831,
+            "logloss": 0.559937,
+            "calibration_gap_pp": 42.88
+          },
+          {
+            "band": "60-80",
+            "n": 68,
+            "games": 68,
+            "hit_rate_pct": 89.71,
+            "mean_p_pct": 74.55,
+            "brier": 0.115407,
+            "logloss": 0.404541,
+            "calibration_gap_pp": 15.16
+          },
+          {
+            "band": "80-100",
+            "n": 4,
+            "games": 4,
+            "hit_rate_pct": 75.0,
+            "mean_p_pct": 83.95,
+            "brier": 0.203338,
+            "logloss": 0.617577,
+            "calibration_gap_pp": -8.95
+          }
+        ]
+      },
+      "team_threes": {
+        "metrics": {
+          "n": 82,
+          "games": 82,
+          "hit_rate_pct": 81.71,
+          "mean_p_pct": 75.36,
+          "brier": 0.150379,
+          "logloss": 0.48171,
+          "calibration_gap_pp": 6.35
+        },
+        "bins": [
+          {
+            "band": "40-60",
+            "n": 3,
+            "games": 3,
+            "hit_rate_pct": 33.33,
+            "mean_p_pct": 57.15,
+            "brier": 0.276201,
+            "logloss": 0.745869,
+            "calibration_gap_pp": -23.82
+          },
+          {
+            "band": "60-80",
+            "n": 69,
+            "games": 69,
+            "hit_rate_pct": 84.06,
+            "mean_p_pct": 74.64,
+            "brier": 0.142521,
+            "logloss": 0.463615,
+            "calibration_gap_pp": 9.42
+          },
+          {
+            "band": "80-100",
+            "n": 10,
+            "games": 10,
+            "hit_rate_pct": 80.0,
+            "mean_p_pct": 85.76,
+            "brier": 0.166851,
+            "logloss": 0.527323,
+            "calibration_gap_pp": -5.76
+          }
+        ]
+      },
+      "total": {
+        "metrics": {
+          "n": 90,
+          "games": 90,
+          "hit_rate_pct": 83.33,
+          "mean_p_pct": 75.45,
+          "brier": 0.144968,
+          "logloss": 0.468293,
+          "calibration_gap_pp": 7.88
+        },
+        "bins": [
+          {
+            "band": "60-80",
+            "n": 81,
+            "games": 81,
+            "hit_rate_pct": 82.72,
+            "mean_p_pct": 74.43,
+            "brier": 0.149408,
+            "logloss": 0.478821,
+            "calibration_gap_pp": 8.29
+          },
+          {
+            "band": "80-100",
+            "n": 9,
+            "games": 9,
+            "hit_rate_pct": 88.89,
+            "mean_p_pct": 84.68,
+            "brier": 0.105015,
+            "logloss": 0.373542,
+            "calibration_gap_pp": 4.21
+          }
+        ]
+      },
+      "winner": {
+        "metrics": {
+          "n": 3,
+          "games": 3,
+          "hit_rate_pct": 66.67,
+          "mean_p_pct": 66.72,
+          "brier": 0.190772,
+          "logloss": 0.565591,
+          "calibration_gap_pp": -0.06
+        },
+        "bins": [
+          {
+            "band": "60-80",
+            "n": 3,
+            "games": 3,
+            "hit_rate_pct": 66.67,
+            "mean_p_pct": 66.72,
+            "brier": 0.190772,
+            "logloss": 0.565591,
+            "calibration_gap_pp": -0.06
+          }
+        ]
+      }
+    },
+    "by_version": {
+      "NBA_CONTEXT_V3": {
+        "n": 348,
+        "games": 116,
+        "hit_rate_pct": 85.92,
+        "mean_p_pct": 74.54,
+        "brier": 0.134003,
+        "logloss": 0.445238,
+        "calibration_gap_pp": 11.38
+      },
+      "SIN_VERSION": {
+        "n": 48,
+        "games": 16,
+        "hit_rate_pct": 75.0,
+        "mean_p_pct": 80.62,
+        "brier": 0.182688,
+        "logloss": 0.559556,
+        "calibration_gap_pp": -5.62
+      }
+    },
+    "shadow_calibration": {
+      "status": "SOLO_SHADOW",
+      "n": 52,
+      "games": 20,
+      "baseline_brier": 0.15952,
+      "shadow_brier": 0.156484,
+      "baseline_logloss": 0.501203,
+      "shadow_logloss": 0.493512,
+      "delta_brier_base_minus_shadow": 0.003035,
+      "delta_logloss_base_minus_shadow": 0.007692,
+      "promote": false,
+      "explanation": "No cambia producción sin holdout futuro independiente y precios reales."
+    }
+  },
+  "real_price_additional": {
+    "by_market": {
+      "extra_h2h": {
+        "n": 1,
+        "games": 1,
+        "wins": 0,
+        "profit_units_simulated": -1,
+        "roi_pct_simulated": -100.0,
+        "mean_model_ev_pct": 100.43,
+        "basis": "PRECIO_REAL_ARCHIVADO; NO APUESTA REAL"
+      },
+      "extra_spreads": {
+        "n": 9,
+        "games": 9,
+        "wins": 3,
+        "profit_units_simulated": -3.17,
+        "roi_pct_simulated": -35.22,
+        "mean_model_ev_pct": 19.95,
+        "basis": "PRECIO_REAL_ARCHIVADO; NO APUESTA REAL"
+      },
+      "extra_totals": {
+        "n": 7,
+        "games": 7,
+        "wins": 1,
+        "profit_units_simulated": -5.09,
+        "roi_pct_simulated": -72.71,
+        "mean_model_ev_pct": 19.63,
+        "basis": "PRECIO_REAL_ARCHIVADO; NO APUESTA REAL"
+      }
+    },
+    "excluded": {
+      "pendiente_o_anulada": 1
+    },
+    "total_priced_settled": 17
+  },
+  "decisions": {
+    "automatic_retraining": "BLOCKED_PENDING_INDEPENDENT_FORWARD_TEST",
+    "mandatory_three": false,
+    "extra_without_verified_price": "ABSTAIN",
+    "note": "La tasa de acierto y las cuotas justas no acreditan rentabilidad."
+  }
+}
