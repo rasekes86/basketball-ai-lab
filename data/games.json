@@ -1021,6 +1021,20 @@
     "start_utc": "2026-12-06T03:00:00+00:00",
     "status": "FINAL"
   },
+  "401909456": {
+    "away": "SAS",
+    "away_score": null,
+    "home": "BOS",
+    "home_score": null,
+    "id": "401909456",
+    "logos": {
+      "BOS": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+      "SAS": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2026-12-12T01:00:00+00:00",
+    "status": "SCHEDULED"
+  },
   "401909834": {
     "away": "ATL",
     "away_score": 132,
@@ -5199,9 +5213,9 @@
   },
   "401937080": {
     "away": "SAS",
-    "away_score": null,
+    "away_score": 109,
     "home": "MEM",
-    "home_score": null,
+    "home_score": 91,
     "id": "401937080",
     "logos": {
       "MEM": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
@@ -5209,7 +5223,7 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-09T02:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401937096": {
     "away": "PHX",

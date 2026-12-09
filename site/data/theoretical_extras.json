@@ -674,6 +674,30 @@
     "start_utc": "2026-12-06T03:00:00+00:00",
     "status": "FALLO"
   },
+  "401909456|extra_teorica": {
+    "away": "SAS",
+    "contract": {
+      "direction": "under",
+      "line": 225.5,
+      "type": "total"
+    },
+    "created_utc": "2026-12-09T06:52:13.415851+00:00",
+    "event_id": "401909456",
+    "fair_odds": 1.64,
+    "home": "BOS",
+    "id": "401909456|extra_teorica",
+    "market": "extra_theoretical_total",
+    "model_version": "NBA_CONTEXT_V3_EXTRA_REFERENCIA",
+    "probability": 0.609846,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "UNDER 225.5 puntos totales (teórico)",
+    "start_utc": "2026-12-12T01:00:00+00:00",
+    "status": "PENDIENTE"
+  },
   "401910023|extra_teorica": {
     "away": "MIL",
     "contract": {
@@ -3060,11 +3084,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "UNDER 230.5 puntos totales (teórico)",
+    "settled_utc": "2026-12-09T06:52:13.415851+00:00",
     "start_utc": "2026-12-09T02:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401937096|extra_teorica": {
     "away": "PHX",
