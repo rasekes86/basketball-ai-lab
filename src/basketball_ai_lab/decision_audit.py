@@ -144,7 +144,7 @@ def _priced_extras(extras):
         price, p = _number(row.get("real_price")), _number(row.get("probability"))
         if (row.get("real_price_status") != "OFRECIDA_API_REGISTRADA" or
                 not created or not captured or not start or not updated or
-                not updated <= captured <= start or not created < start or
+                not updated <= captured < start or not created < start or
                 price is None or not 1 < price <= 100 or
                 p is None or not 0 < p < 1):
             exclusions["cuota_no_verificable_prepartido"] += 1
