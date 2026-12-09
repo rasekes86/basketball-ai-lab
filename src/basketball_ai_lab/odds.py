@@ -16,6 +16,7 @@ API_URL="https://api.the-odds-api.com/v4/sports/basketball_nba/odds"
 MARKETS=("h2h","spreads","totals")
 REQUEST_COST_BUDGET=3
 MAX_CREDITS_PER_MONTH=100  # local safeguard, not the provider limit (500)
+MAX_QUOTE_AGE_HOURS=24  # do not treat stale quotes as still offered
 
 def fetch_snapshot(key,now,state,fetch=None,allow_extra_daily=False):
     """One daily snapshot; at most one additional user-authorized retry per UTC day."""
@@ -146,6 +147,20 @@ def market_consensus_probability(quote, quotes):
     middle=len(values)//2
     return values[middle] if len(values)%2 else (values[middle-1]+values[middle])/2
 
+def _recent_quotes(quotes, now):
+    """Only recently updated and captured offer pairs may imply a market price."""
+    recent=[]
+    for quote in quotes:
+        updated=time_utc(quote.get("updated_utc"))
+        captured=time_utc(quote.get("captured_utc"))
+        if (not updated or not captured or updated>captured or captured>now
+                or (now-updated).total_seconds()>MAX_QUOTE_AGE_HOURS*3600
+                or (now-captured).total_seconds()>MAX_QUOTE_AGE_HOURS*3600):
+            continue
+        recent.append(quote)
+    return recent
+
+
 def choose_extra(game,picks,quotes,now,baseline=None):
     """One offered >1.50, paired-market-audited pregame selection; never a fake price.
 
@@ -167,8 +182,10 @@ def choose_extra(game,picks,quotes,now,baseline=None):
     full_diff=float(hp.get("estimated") if hp else anchor.get("estimated")) if (hp and hp.get("estimated") is not None) or anchor.get("estimated") is not None else None
     # Winner rows store projected home-away point margin.
     full_total=float(tp["estimated"]) if tp else None
+    # A stale second bookmaker can no longer legitimize a fresh-looking offer.
+    recent_quotes=_recent_quotes(quotes,now)
     eligible=[]
-    for q in quotes:
+    for q in recent_quotes:
         if q.get("home")!=game["home"] or q.get("away")!=game["away"]:continue
         quote_start=time_utc(q.get("start_utc"))
         if not quote_start or abs((quote_start-start).total_seconds())>3600:continue
@@ -211,7 +228,7 @@ def choose_extra(game,picks,quotes,now,baseline=None):
         if not .0<p<1.0:continue
         # Repetir la misma cuota concreta es válido: otra capa contará
         # solo 2 posiciones Top 3 activas + esta adicional (sin duplicados).
-        market_p=market_consensus_probability(q,quotes)
+        market_p=market_consensus_probability(q,recent_quotes)
         if market_p is None:continue
         # The old model assigned implausibly high edges to common NBA lines.
         # Reject strong disagreement instead of selecting it as "value".
