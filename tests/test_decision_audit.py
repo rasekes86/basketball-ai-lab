@@ -6,6 +6,7 @@ from datetime import datetime, timedelta, timezone
 from basketball_ai_lab.decision_audit import (
     _valid_pick, _walkforward, _priced_extras, build_report,
 )
+from basketball_ai_lab.odds import _recent_quotes
 
 START = datetime(2026, 10, 1, tzinfo=timezone.utc)
 
@@ -71,6 +72,16 @@ class DecisionAuditTests(unittest.TestCase):
         self.assertEqual(report["total_priced_settled"], 1)
         self.assertEqual(report["by_market"]["extra_totals"]["profit_units_simulated"], .8)
         self.assertEqual(report["excluded"]["cuota_no_verificable_prepartido"], 1)
+
+    def test_stale_bookmaker_cannot_support_consensus(self):
+        now = START + timedelta(days=70)
+        q = {"updated_utc": (now - timedelta(minutes=5)).isoformat(),
+             "captured_utc": now.isoformat(), "bookmaker": "fresh"}
+        stale = {**q, "bookmaker": "stale",
+                 "updated_utc": (now - timedelta(hours=25)).isoformat()}
+        future = {**q, "bookmaker": "future",
+                  "captured_utc": (now + timedelta(seconds=1)).isoformat()}
+        self.assertEqual(_recent_quotes([q, stale, future], now), [q])
 
     def test_read_only_and_no_unwarranted_promotion(self):
         picks = {str(i): pick(i, result=i % 2) for i in range(40)}
