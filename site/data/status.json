@@ -4,16 +4,16 @@
   "boxscores_new": 0,
   "boxscores_unavailable": 0,
   "extras_archived": 18,
-  "extras_displayed": 161,
+  "extras_displayed": 163,
   "extras_evaluated": 17,
-  "extras_theoretical_archived": 145,
-  "extras_theoretical_evaluated": 105,
-  "extras_theoretical_hits": 68,
+  "extras_theoretical_archived": 147,
+  "extras_theoretical_evaluated": 106,
+  "extras_theoretical_hits": 69,
   "extras_unit_profit": -9.26,
   "extras_verified_priced": 17,
   "extras_voided": 1,
   "extras_with_real_price": 18,
-  "final_games": 340,
+  "final_games": 341,
   "forecast_model_version": "NBA_CONTEXT_V3",
   "games": 395,
   "historical_coverage": {
@@ -184,9 +184,9 @@
   "logo_teams": 30,
   "market_metrics": {
     "handicap": {
-      "accuracy": 0.84,
-      "brier": 0.14775,
-      "evaluated": 75,
+      "accuracy": 0.8289,
+      "brier": 0.15321,
+      "evaluated": 76,
       "hits": 63
     },
     "team_assists": {
@@ -208,10 +208,10 @@
       "hits": 66
     },
     "total": {
-      "accuracy": 0.8315,
-      "brier": 0.14592,
-      "evaluated": 89,
-      "hits": 74
+      "accuracy": 0.8333,
+      "brier": 0.14497,
+      "evaluated": 90,
+      "hits": 75
     },
     "winner": {
       "accuracy": 0.6667,
@@ -221,21 +221,21 @@
     }
   },
   "new_extras": 0,
-  "new_settlements": 0,
-  "new_theoretical_extras": 0,
-  "new_top3_picks": 0,
+  "new_settlements": 3,
+  "new_theoretical_extras": 2,
+  "new_top3_picks": 6,
   "new_voids": 0,
   "no_historical_repricing": true,
   "no_top3_reasons": {},
   "notice": "Top 3 y cuarta referencia teórica usan cuotas justas matemáticas NO ofrecidas. Solo las adicionales reales tienen bookmaker y precio archivado. Todas las simulaciones son hipotéticas.",
   "odds_calls_month": 27,
-  "odds_quoted_outcomes_this_run": 52,
+  "odds_quoted_outcomes_this_run": 0,
   "odds_recheck_result": null,
-  "odds_status": "OK",
+  "odds_status": "YA_CONSULTADO_HOY",
   "one_time_refresh_applied": false,
-  "pending_postmatch_games": 0,
-  "pending_postmatch_selections": 0,
-  "pending_postmatch_team_stats": 0,
+  "pending_postmatch_games": 1,
+  "pending_postmatch_selections": 1,
+  "pending_postmatch_team_stats": 1,
   "provider": "ESPN (public, undocumented)",
   "quality": "EXPERIMENTAL_NO_CALIBRADO",
   "review_required": {},
@@ -249,20 +249,20 @@
   "source_successful_days": 12,
   "superseded_future_extras": 0,
   "superseded_future_top3": 0,
-  "top3_accuracy": 0.8487,
-  "top3_archived": 510,
-  "top3_brier": 0.13853,
-  "top3_evaluated": 390,
-  "top3_hits": 331,
-  "top3_original_archived": 510,
+  "top3_accuracy": 0.8469,
+  "top3_archived": 516,
+  "top3_brier": 0.13941,
+  "top3_evaluated": 392,
+  "top3_hits": 332,
+  "top3_original_archived": 516,
   "top3_promoted_to_additional": 0,
   "top3_theoretical_balance": {
     "by_market": {
       "handicap": {
         "hits": 63,
-        "net_eur": 9.084,
-        "roi_pct": 12.11,
-        "settled": 75
+        "net_eur": 8.084,
+        "roi_pct": 10.64,
+        "settled": 76
       },
       "team_assists": {
         "hits": 62,
@@ -283,10 +283,10 @@
         "settled": 81
       },
       "total": {
-        "hits": 74,
-        "net_eur": 9.146,
-        "roi_pct": 10.28,
-        "settled": 89
+        "hits": 75,
+        "net_eur": 9.472,
+        "roi_pct": 10.52,
+        "settled": 90
       },
       "winner": {
         "hits": 2,
@@ -295,14 +295,14 @@
         "settled": 3
       }
     },
-    "net_eur": 50.453,
+    "net_eur": 49.779,
     "price_basis": "MATHEMATICAL_1_OVER_P_NOT_OFFERED",
-    "roi_pct": 12.94,
-    "settled": 390,
+    "roi_pct": 12.7,
+    "settled": 392,
     "stake_eur": 1.0,
-    "total_staked_eur": 390.0
+    "total_staked_eur": 392.0
   },
   "top3_voided": 0,
-  "upcoming": 39,
-  "updated_utc": "2026-12-09T00:57:40.584945+00:00"
+  "upcoming": 40,
+  "updated_utc": "2026-12-09T04:20:13.498212+00:00"
 }

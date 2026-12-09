@@ -5185,9 +5185,9 @@
   },
   "401937079": {
     "away": "BOS",
-    "away_score": null,
+    "away_score": 111,
     "home": "ATL",
-    "home_score": null,
+    "home_score": 97,
     "id": "401937079",
     "logos": {
       "ATL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
@@ -5195,7 +5195,7 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-09T00:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401937080": {
     "away": "SAS",

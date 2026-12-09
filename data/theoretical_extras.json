@@ -2969,6 +2969,54 @@
     "start_utc": "2026-12-15T03:00:00+00:00",
     "status": "PENDIENTE"
   },
+  "401910115|extra_teorica": {
+    "away": "SAS",
+    "contract": {
+      "direction": "over",
+      "line": 220.5,
+      "type": "total"
+    },
+    "created_utc": "2026-12-09T04:20:13.498212+00:00",
+    "event_id": "401910115",
+    "fair_odds": 1.509,
+    "home": "CLE",
+    "id": "401910115|extra_teorica",
+    "market": "extra_theoretical_total",
+    "model_version": "NBA_CONTEXT_V3_EXTRA_REFERENCIA",
+    "probability": 0.66256,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "OVER 220.5 puntos totales (teórico)",
+    "start_utc": "2026-12-16T01:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910116|extra_teorica": {
+    "away": "DEN",
+    "contract": {
+      "direction": "under",
+      "line": 230.5,
+      "type": "total"
+    },
+    "created_utc": "2026-12-09T04:20:13.498212+00:00",
+    "event_id": "401910116",
+    "fair_odds": 1.595,
+    "home": "POR",
+    "id": "401910116|extra_teorica",
+    "market": "extra_theoretical_total",
+    "model_version": "NBA_CONTEXT_V3_EXTRA_REFERENCIA",
+    "probability": 0.627154,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "UNDER 230.5 puntos totales (teórico)",
+    "start_utc": "2026-12-16T04:00:00+00:00",
+    "status": "PENDIENTE"
+  },
   "401937079|extra_teorica": {
     "away": "BOS",
     "contract": {
@@ -2987,11 +3035,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "UNDER 225.5 puntos totales (teórico)",
+    "settled_utc": "2026-12-09T04:20:13.498212+00:00",
     "start_utc": "2026-12-09T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401937080|extra_teorica": {
     "away": "SAS",
