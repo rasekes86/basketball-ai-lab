@@ -15714,12 +15714,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "GSW: OVER 9.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-11T09:52:16.070836+00:00",
     "start_utc": "2026-12-11T03:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401937114|total": {
     "away": "DEN",
@@ -15797,12 +15798,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 0,
     "retrospective": false,
     "sample_games": 12,
     "selection": "LAL: OVER 9.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-11T09:52:16.070836+00:00",
     "start_utc": "2026-12-11T03:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "FALLO"
   },
   "401937115|total": {
     "away": "UTA",
@@ -15880,12 +15882,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "MIN: UNDER 17.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-11T09:52:16.070836+00:00",
     "start_utc": "2026-12-11T03:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401937116|total": {
     "away": "MIN",
@@ -15963,12 +15966,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "HOU: UNDER 34.5 asistencias del equipo (teórico)",
+    "settled_utc": "2026-12-11T09:52:16.070836+00:00",
     "start_utc": "2026-12-11T03:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401937117|team_threes": {
     "away": "HOU",
@@ -15992,12 +15996,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "HOU: OVER 9.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-11T09:52:16.070836+00:00",
     "start_utc": "2026-12-11T03:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401938680|handicap": {
     "away": "DET",
