@@ -6838,5 +6838,185 @@
         "threes": 16
       }
     }
+  },
+  "401937107": {
+    "away": "NYK",
+    "home": "CHA",
+    "id": "401937107",
+    "retrieved_utc": "2026-12-11T07:17:43.651058+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-11T00:00:00+00:00",
+    "teams": {
+      "CHA": {
+        "assists": 23,
+        "rebounds": 38,
+        "threes": 17
+      },
+      "NYK": {
+        "assists": 22,
+        "rebounds": 35,
+        "threes": 13
+      }
+    }
+  },
+  "401937108": {
+    "away": "CHI",
+    "home": "ORL",
+    "id": "401937108",
+    "retrieved_utc": "2026-12-11T07:17:43.651058+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-11T00:00:00+00:00",
+    "teams": {
+      "CHI": {
+        "assists": 21,
+        "rebounds": 40,
+        "threes": 13
+      },
+      "ORL": {
+        "assists": 21,
+        "rebounds": 46,
+        "threes": 11
+      }
+    }
+  },
+  "401937109": {
+    "away": "IND",
+    "home": "WAS",
+    "id": "401937109",
+    "retrieved_utc": "2026-12-11T07:17:43.651058+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-11T00:00:00+00:00",
+    "teams": {
+      "IND": {
+        "assists": 27,
+        "rebounds": 48,
+        "threes": 15
+      },
+      "WAS": {
+        "assists": 29,
+        "rebounds": 50,
+        "threes": 13
+      }
+    }
+  },
+  "401937110": {
+    "away": "NOP",
+    "home": "BKN",
+    "id": "401937110",
+    "retrieved_utc": "2026-12-11T07:17:43.651058+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-11T00:30:00+00:00",
+    "teams": {
+      "BKN": {
+        "assists": 28,
+        "rebounds": 55,
+        "threes": 17
+      },
+      "NOP": {
+        "assists": 21,
+        "rebounds": 37,
+        "threes": 13
+      }
+    }
+  },
+  "401937111": {
+    "away": "CLE",
+    "home": "MIA",
+    "id": "401937111",
+    "retrieved_utc": "2026-12-11T07:17:43.651058+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-11T00:30:00+00:00",
+    "teams": {
+      "CLE": {
+        "assists": 16,
+        "rebounds": 46,
+        "threes": 8
+      },
+      "MIA": {
+        "assists": 39,
+        "rebounds": 42,
+        "threes": 21
+      }
+    }
+  },
+  "401937112": {
+    "away": "TOR",
+    "home": "MIL",
+    "id": "401937112",
+    "retrieved_utc": "2026-12-11T07:17:43.651058+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-11T01:00:00+00:00",
+    "teams": {
+      "MIL": {
+        "assists": 24,
+        "rebounds": 43,
+        "threes": 17
+      },
+      "TOR": {
+        "assists": 34,
+        "rebounds": 41,
+        "threes": 16
+      }
+    }
+  },
+  "401937113": {
+    "away": "OKC",
+    "home": "PHX",
+    "id": "401937113",
+    "retrieved_utc": "2026-12-11T07:17:43.651058+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-11T02:00:00+00:00",
+    "teams": {
+      "OKC": {
+        "assists": 16,
+        "rebounds": 51,
+        "threes": 12
+      },
+      "PHX": {
+        "assists": 19,
+        "rebounds": 38,
+        "threes": 12
+      }
+    }
+  },
+  "401938680": {
+    "away": "DET",
+    "home": "PHI",
+    "id": "401938680",
+    "retrieved_utc": "2026-12-11T07:17:43.651058+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-11T00:00:00+00:00",
+    "teams": {
+      "DET": {
+        "assists": 31,
+        "rebounds": 43,
+        "threes": 14
+      },
+      "PHI": {
+        "assists": 18,
+        "rebounds": 42,
+        "threes": 3
+      }
+    }
+  },
+  "401938765": {
+    "away": "POR",
+    "home": "DAL",
+    "id": "401938765",
+    "retrieved_utc": "2026-12-11T07:17:43.651058+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-11T01:00:00+00:00",
+    "teams": {
+      "DAL": {
+        "assists": 25,
+        "rebounds": 38,
+        "threes": 13
+      },
+      "POR": {
+        "assists": 19,
+        "rebounds": 52,
+        "threes": 13
+      }
+    }
   }
 }
