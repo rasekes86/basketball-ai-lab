@@ -3425,6 +3425,78 @@
     "start_utc": "2026-12-18T02:00:00+00:00",
     "status": "PENDIENTE"
   },
+  "401910133|extra_teorica": {
+    "away": "OKC",
+    "contract": {
+      "direction": "under",
+      "line": 230.5,
+      "type": "total"
+    },
+    "created_utc": "2026-12-12T00:26:51.495687+00:00",
+    "event_id": "401910133",
+    "fair_odds": 1.635,
+    "home": "CHA",
+    "id": "401910133|extra_teorica",
+    "market": "extra_theoretical_total",
+    "model_version": "NBA_CONTEXT_V3_EXTRA_REFERENCIA",
+    "probability": 0.611712,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "UNDER 230.5 puntos totales (teórico)",
+    "start_utc": "2026-12-19T00:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910135|extra_teorica": {
+    "away": "NYK",
+    "contract": {
+      "direction": "under",
+      "line": 230.5,
+      "type": "total"
+    },
+    "created_utc": "2026-12-12T00:26:51.495687+00:00",
+    "event_id": "401910135",
+    "fair_odds": 1.629,
+    "home": "WAS",
+    "id": "401910135|extra_teorica",
+    "market": "extra_theoretical_total",
+    "model_version": "NBA_CONTEXT_V3_EXTRA_REFERENCIA",
+    "probability": 0.613988,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "UNDER 230.5 puntos totales (teórico)",
+    "start_utc": "2026-12-19T00:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910139|extra_teorica": {
+    "away": "GSW",
+    "contract": {
+      "direction": "under",
+      "line": 230.5,
+      "type": "total"
+    },
+    "created_utc": "2026-12-12T00:26:51.495687+00:00",
+    "event_id": "401910139",
+    "fair_odds": 1.634,
+    "home": "TOR",
+    "id": "401910139|extra_teorica",
+    "market": "extra_theoretical_total",
+    "model_version": "NBA_CONTEXT_V3_EXTRA_REFERENCIA",
+    "probability": 0.612126,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "UNDER 230.5 puntos totales (teórico)",
+    "start_utc": "2026-12-19T00:00:00+00:00",
+    "status": "PENDIENTE"
+  },
   "401937079|extra_teorica": {
     "away": "BOS",
     "contract": {

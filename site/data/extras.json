@@ -1,4 +1,33 @@
 {
+  "401909456|extra": {
+    "away": "SAS",
+    "bookmaker": "bovada",
+    "captured_utc": "2026-12-12T00:26:51.495687+00:00",
+    "contract": {
+      "home_margin_line": -2.5,
+      "side": "home",
+      "type": "handicap"
+    },
+    "created_utc": "2026-12-12T00:26:51.495687+00:00",
+    "estimated_ev": 0.047,
+    "event_id": "401909456",
+    "home": "BOS",
+    "id": "401909456|extra",
+    "market": "extra_spreads",
+    "model_version": "NBA_CONTEXT_V3_MARKET_GUARD",
+    "probability": 0.536935,
+    "provider": "The Odds API",
+    "quality": "NO_CALIBRADO",
+    "quote_event_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+    "quote_updated_utc": "2026-12-12T00:25:37+00:00",
+    "real_price": 1.95,
+    "real_price_status": "OFRECIDA_API_REGISTRADA",
+    "result": null,
+    "retrospective": false,
+    "selection": "BOS +2.5 puntos (hándicap)",
+    "start_utc": "2026-12-12T01:00:00+00:00",
+    "status": "PENDIENTE"
+  },
   "401910007|extra": {
     "away": "MEM",
     "bookmaker": "lowvig",

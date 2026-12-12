@@ -5264,7 +5264,7 @@
       "MIA": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
     },
     "source": "ESPN",
-    "start_utc": "2026-12-19T00:00:00+00:00",
+    "start_utc": "2026-12-19T01:00:00+00:00",
     "status": "SCHEDULED"
   },
   "401910135": {
@@ -5334,7 +5334,7 @@
       "TOR": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
     },
     "source": "ESPN",
-    "start_utc": "2026-12-19T00:30:00+00:00",
+    "start_utc": "2026-12-19T00:00:00+00:00",
     "status": "SCHEDULED"
   },
   "401910140": {
@@ -5405,6 +5405,62 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-19T01:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910145": {
+    "away": "POR",
+    "away_score": null,
+    "home": "CHA",
+    "home_score": null,
+    "id": "401910145",
+    "logos": {
+      "CHA": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "POR": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2026-12-19T23:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910146": {
+    "away": "ORL",
+    "away_score": null,
+    "home": "ATL",
+    "home_score": null,
+    "id": "401910146",
+    "logos": {
+      "ATL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "ORL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2026-12-20T00:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910147": {
+    "away": "CHI",
+    "away_score": null,
+    "home": "DAL",
+    "home_score": null,
+    "id": "401910147",
+    "logos": {
+      "CHI": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "DAL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2026-12-20T01:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910148": {
+    "away": "LAL",
+    "away_score": null,
+    "home": "DEN",
+    "home_score": null,
+    "id": "401910148",
+    "logos": {
+      "DEN": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "LAL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2026-12-20T02:00:00+00:00",
     "status": "SCHEDULED"
   },
   "401937079": {
