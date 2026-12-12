@@ -22,11 +22,12 @@
     "quote_updated_utc": "2026-12-12T00:25:37+00:00",
     "real_price": 1.95,
     "real_price_status": "OFRECIDA_API_REGISTRADA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "BOS +2.5 puntos (hándicap)",
+    "settled_utc": "2026-12-12T07:13:48.557051+00:00",
     "start_utc": "2026-12-12T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910007|extra": {
     "away": "MEM",
