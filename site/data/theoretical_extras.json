@@ -2612,11 +2612,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "UNDER 230.5 puntos totales (teórico)",
+    "settled_utc": "2026-12-13T22:48:36.788559+00:00",
     "start_utc": "2026-12-13T20:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910099|extra_teorica": {
     "away": "TOR",
@@ -3840,6 +3841,54 @@
     "retrospective": false,
     "selection": "OVER 220.5 puntos totales (teórico)",
     "start_utc": "2026-12-20T20:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910150|extra_teorica": {
+    "away": "HOU",
+    "contract": {
+      "direction": "over",
+      "line": 220.5,
+      "type": "total"
+    },
+    "created_utc": "2026-12-13T22:48:36.788559+00:00",
+    "event_id": "401910150",
+    "fair_odds": 1.557,
+    "home": "TOR",
+    "id": "401910150|extra_teorica",
+    "market": "extra_theoretical_total",
+    "model_version": "NBA_CONTEXT_V3_EXTRA_REFERENCIA",
+    "probability": 0.642394,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "OVER 220.5 puntos totales (teórico)",
+    "start_utc": "2026-12-20T20:30:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910151|extra_teorica": {
+    "away": "PHX",
+    "contract": {
+      "direction": "over",
+      "line": 215.5,
+      "type": "total"
+    },
+    "created_utc": "2026-12-13T22:48:36.788559+00:00",
+    "event_id": "401910151",
+    "fair_odds": 1.517,
+    "home": "MEM",
+    "id": "401910151|extra_teorica",
+    "market": "extra_theoretical_total",
+    "model_version": "NBA_CONTEXT_V3_EXTRA_REFERENCIA",
+    "probability": 0.658998,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "CUOTA_JUSTA_TEORICA_NO_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "OVER 215.5 puntos totales (teórico)",
+    "start_utc": "2026-12-20T21:00:00+00:00",
     "status": "PENDIENTE"
   },
   "401937079|extra_teorica": {
