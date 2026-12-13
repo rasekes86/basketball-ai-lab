@@ -1,12 +1,12 @@
 {
   "advanced_stats_enabled": true,
   "boxscores_archived": 364,
-  "boxscores_new": 5,
+  "boxscores_new": 0,
   "boxscores_unavailable": 0,
   "extras_archived": 20,
-  "extras_displayed": 196,
+  "extras_displayed": 197,
   "extras_evaluated": 19,
-  "extras_theoretical_archived": 180,
+  "extras_theoretical_archived": 181,
   "extras_theoretical_evaluated": 129,
   "extras_theoretical_hits": 85,
   "extras_unit_profit": -7.4,
@@ -221,9 +221,9 @@
     }
   },
   "new_extras": 0,
-  "new_settlements": 11,
-  "new_theoretical_extras": 0,
-  "new_top3_picks": 0,
+  "new_settlements": 0,
+  "new_theoretical_extras": 1,
+  "new_top3_picks": 3,
   "new_voids": 0,
   "no_historical_repricing": true,
   "no_top3_reasons": {},
@@ -245,16 +245,16 @@
   "source_distinct_games_returned": 83,
   "source_failed_days": 0,
   "source_failures": [],
-  "source_requests": 17,
+  "source_requests": 12,
   "source_successful_days": 12,
   "superseded_future_extras": 0,
   "superseded_future_top3": 0,
   "top3_accuracy": 0.8463,
-  "top3_archived": 615,
+  "top3_archived": 618,
   "top3_brier": 0.13976,
   "top3_evaluated": 462,
   "top3_hits": 391,
-  "top3_original_archived": 615,
+  "top3_original_archived": 618,
   "top3_promoted_to_additional": 0,
   "top3_theoretical_balance": {
     "by_market": {
@@ -304,5 +304,5 @@
   },
   "top3_voided": 0,
   "upcoming": 51,
-  "updated_utc": "2026-12-13T08:12:15.956330+00:00"
+  "updated_utc": "2026-12-13T20:18:37.125569+00:00"
 }
