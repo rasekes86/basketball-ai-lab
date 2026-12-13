@@ -493,6 +493,35 @@
     "start_utc": "2026-11-20T01:00:00+00:00",
     "status": "ACIERTO"
   },
+  "401910095|extra": {
+    "away": "MIN",
+    "bookmaker": "betrivers",
+    "captured_utc": "2026-12-13T01:19:21.421934+00:00",
+    "contract": {
+      "direction": "over",
+      "line": 214.5,
+      "type": "total"
+    },
+    "created_utc": "2026-12-13T01:19:21.421934+00:00",
+    "estimated_ev": 0.027,
+    "event_id": "401910095",
+    "home": "PHX",
+    "id": "401910095|extra",
+    "market": "extra_totals",
+    "model_version": "NBA_CONTEXT_V3_MARKET_GUARD",
+    "probability": 0.537692,
+    "provider": "The Odds API",
+    "quality": "NO_CALIBRADO",
+    "quote_event_id": "8a13fda6e93d0296138ec932e27ce4c7",
+    "quote_updated_utc": "2026-12-13T01:18:59+00:00",
+    "real_price": 1.91,
+    "real_price_status": "OFRECIDA_API_REGISTRADA",
+    "result": null,
+    "retrospective": false,
+    "selection": "OVER 214.5 puntos totales",
+    "start_utc": "2026-12-13T02:00:00+00:00",
+    "status": "PENDIENTE"
+  },
   "401937099|extra": {
     "away": "WAS",
     "bookmaker": "fanduel",
