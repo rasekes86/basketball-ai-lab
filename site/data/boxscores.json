@@ -6659,6 +6659,106 @@
       }
     }
   },
+  "401910093": {
+    "away": "GSW",
+    "home": "CLE",
+    "id": "401910093",
+    "retrieved_utc": "2026-12-13T08:12:15.956330+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-13T01:00:00+00:00",
+    "teams": {
+      "CLE": {
+        "assists": 27,
+        "rebounds": 36,
+        "threes": 10
+      },
+      "GSW": {
+        "assists": 31,
+        "rebounds": 38,
+        "threes": 15
+      }
+    }
+  },
+  "401910094": {
+    "away": "NYK",
+    "home": "MIA",
+    "id": "401910094",
+    "retrieved_utc": "2026-12-13T08:12:15.956330+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-13T01:30:00+00:00",
+    "teams": {
+      "MIA": {
+        "assists": 20,
+        "rebounds": 55,
+        "threes": 16
+      },
+      "NYK": {
+        "assists": 20,
+        "rebounds": 49,
+        "threes": 16
+      }
+    }
+  },
+  "401910095": {
+    "away": "MIN",
+    "home": "PHX",
+    "id": "401910095",
+    "retrieved_utc": "2026-12-13T08:12:15.956330+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-13T02:00:00+00:00",
+    "teams": {
+      "MIN": {
+        "assists": 30,
+        "rebounds": 36,
+        "threes": 18
+      },
+      "PHX": {
+        "assists": 26,
+        "rebounds": 32,
+        "threes": 10
+      }
+    }
+  },
+  "401910096": {
+    "away": "DEN",
+    "home": "UTA",
+    "id": "401910096",
+    "retrieved_utc": "2026-12-13T08:12:15.956330+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-13T02:30:00+00:00",
+    "teams": {
+      "DEN": {
+        "assists": 37,
+        "rebounds": 34,
+        "threes": 16
+      },
+      "UTA": {
+        "assists": 33,
+        "rebounds": 45,
+        "threes": 14
+      }
+    }
+  },
+  "401910097": {
+    "away": "ATL",
+    "home": "POR",
+    "id": "401910097",
+    "retrieved_utc": "2026-12-13T08:12:15.956330+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-13T03:00:00+00:00",
+    "teams": {
+      "ATL": {
+        "assists": 31,
+        "rebounds": 48,
+        "threes": 16
+      },
+      "POR": {
+        "assists": 31,
+        "rebounds": 42,
+        "threes": 19
+      }
+    }
+  },
   "401937079": {
     "away": "BOS",
     "home": "ATL",
