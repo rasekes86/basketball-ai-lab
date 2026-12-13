@@ -516,11 +516,12 @@
     "quote_updated_utc": "2026-12-13T01:18:59+00:00",
     "real_price": 1.91,
     "real_price_status": "OFRECIDA_API_REGISTRADA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "OVER 214.5 puntos totales",
+    "settled_utc": "2026-12-13T05:43:14.287553+00:00",
     "start_utc": "2026-12-13T02:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401937099|extra": {
     "away": "WAS",
