@@ -6759,6 +6759,26 @@
       }
     }
   },
+  "401910098": {
+    "away": "BOS",
+    "home": "BKN",
+    "id": "401910098",
+    "retrieved_utc": "2026-12-14T01:06:48.508734+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-13T20:00:00+00:00",
+    "teams": {
+      "BKN": {
+        "assists": 25,
+        "rebounds": 40,
+        "threes": 18
+      },
+      "BOS": {
+        "assists": 28,
+        "rebounds": 35,
+        "threes": 21
+      }
+    }
+  },
   "401937079": {
     "away": "BOS",
     "home": "ATL",
