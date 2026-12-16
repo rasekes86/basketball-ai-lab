@@ -7119,6 +7119,26 @@
       }
     }
   },
+  "401910116": {
+    "away": "DEN",
+    "home": "POR",
+    "id": "401910116",
+    "retrieved_utc": "2026-12-16T16:17:31.913676+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-16T04:00:00+00:00",
+    "teams": {
+      "DEN": {
+        "assists": 23,
+        "rebounds": 38,
+        "threes": 9
+      },
+      "POR": {
+        "assists": 20,
+        "rebounds": 45,
+        "threes": 13
+      }
+    }
+  },
   "401937079": {
     "away": "BOS",
     "home": "ATL",
