@@ -523,6 +523,35 @@
     "start_utc": "2026-12-13T02:00:00+00:00",
     "status": "ACIERTO"
   },
+  "401910125|extra": {
+    "away": "MIA",
+    "bookmaker": "lowvig",
+    "captured_utc": "2026-12-16T01:29:56.337048+00:00",
+    "contract": {
+      "home_margin_line": -2.5,
+      "side": "home",
+      "type": "handicap"
+    },
+    "created_utc": "2026-12-16T01:29:56.337048+00:00",
+    "estimated_ev": 0.0355,
+    "event_id": "401910125",
+    "home": "MEM",
+    "id": "401910125|extra",
+    "market": "extra_spreads",
+    "model_version": "NBA_CONTEXT_V3_MARKET_GUARD",
+    "probability": 0.533781,
+    "provider": "The Odds API",
+    "quality": "NO_CALIBRADO",
+    "quote_event_id": "22473e82c56f0132a1d7b7f6a17369b2",
+    "quote_updated_utc": "2026-12-16T01:29:49+00:00",
+    "real_price": 1.94,
+    "real_price_status": "OFRECIDA_API_REGISTRADA",
+    "result": null,
+    "retrospective": false,
+    "selection": "MEM +2.5 puntos (hándicap)",
+    "start_utc": "2026-12-17T01:00:00+00:00",
+    "status": "PENDIENTE"
+  },
   "401937099|extra": {
     "away": "WAS",
     "bookmaker": "fanduel",
