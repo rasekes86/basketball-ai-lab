@@ -4989,9 +4989,9 @@
   },
   "401910115": {
     "away": "SAS",
-    "away_score": null,
+    "away_score": 117,
     "home": "CLE",
-    "home_score": null,
+    "home_score": 113,
     "id": "401910115",
     "logos": {
       "CLE": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
@@ -4999,7 +4999,7 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-16T01:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910116": {
     "away": "DEN",
