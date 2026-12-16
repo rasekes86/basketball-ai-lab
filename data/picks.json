@@ -12567,12 +12567,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "SAS: UNDER 34.5 asistencias del equipo (teórico)",
+    "settled_utc": "2026-12-16T07:09:52.507701+00:00",
     "start_utc": "2026-12-16T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910115|total": {
     "away": "SAS",
@@ -12679,11 +12680,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "UNDER 244.5 puntos (teórico)",
+    "settled_utc": "2026-12-16T07:09:52.507701+00:00",
     "start_utc": "2026-12-16T04:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910117|handicap": {
     "away": "WAS",

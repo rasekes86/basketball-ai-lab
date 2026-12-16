@@ -5003,9 +5003,9 @@
   },
   "401910116": {
     "away": "DEN",
-    "away_score": null,
+    "away_score": 120,
     "home": "POR",
-    "home_score": null,
+    "home_score": 111,
     "id": "401910116",
     "logos": {
       "DEN": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
@@ -5013,7 +5013,7 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-16T04:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910117": {
     "away": "WAS",

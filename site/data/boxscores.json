@@ -7099,6 +7099,26 @@
       }
     }
   },
+  "401910115": {
+    "away": "SAS",
+    "home": "CLE",
+    "id": "401910115",
+    "retrieved_utc": "2026-12-16T07:09:52.507701+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-16T01:00:00+00:00",
+    "teams": {
+      "CLE": {
+        "assists": 25,
+        "rebounds": 43,
+        "threes": 13
+      },
+      "SAS": {
+        "assists": 29,
+        "rebounds": 41,
+        "threes": 12
+      }
+    }
+  },
   "401937079": {
     "away": "BOS",
     "home": "ATL",
