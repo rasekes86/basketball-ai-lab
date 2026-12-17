@@ -12709,11 +12709,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "BOS: +6.5 puntos (hándicap teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910117|team_assists": {
     "away": "WAS",
@@ -12737,12 +12738,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "BOS: UNDER 34.5 asistencias del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910117|team_threes": {
     "away": "WAS",
@@ -12766,12 +12768,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "BOS: UNDER 19.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910118|team_rebounds": {
     "away": "LAC",
@@ -12795,12 +12798,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "LAC: OVER 33.5 rebotes del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910118|team_threes": {
     "away": "LAC",
@@ -12824,12 +12828,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "LAC: UNDER 17.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910118|total": {
     "away": "LAC",
@@ -12851,11 +12856,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 0,
     "retrospective": false,
     "selection": "OVER 204.5 puntos (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "FALLO"
   },
   "401910119|team_assists": {
     "away": "PHX",
@@ -12879,12 +12885,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "DET: OVER 22.5 asistencias del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910119|team_threes": {
     "away": "PHX",
@@ -12908,12 +12915,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "PHX: UNDER 15.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910119|total": {
     "away": "PHX",
@@ -12935,11 +12943,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "OVER 204.5 puntos (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910120|team_assists": {
     "away": "GSW",
@@ -12963,12 +12972,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 0,
     "retrospective": false,
     "sample_games": 12,
     "selection": "IND: UNDER 34.5 asistencias del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "FALLO"
   },
   "401910120|team_threes": {
     "away": "GSW",
@@ -12992,12 +13002,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "GSW: OVER 9.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910120|total": {
     "away": "GSW",
@@ -13019,11 +13030,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "UNDER 244.5 puntos (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910121|handicap": {
     "away": "CLE",
@@ -13045,11 +13057,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 0,
     "retrospective": false,
     "selection": "ORL: +9.5 puntos (hándicap teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "FALLO"
   },
   "401910121|team_rebounds": {
     "away": "CLE",
@@ -13073,12 +13086,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "ORL: UNDER 49.5 rebotes del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910121|total": {
     "away": "CLE",
@@ -13100,11 +13114,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "UNDER 244.5 puntos (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910122|handicap": {
     "away": "DAL",
@@ -13126,11 +13141,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "BKN: +12.5 puntos (hándicap teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910122|team_assists": {
     "away": "DAL",
@@ -13154,12 +13170,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "DAL: OVER 22.5 asistencias del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910122|team_rebounds": {
     "away": "DAL",
@@ -13183,12 +13200,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "BKN: UNDER 49.5 rebotes del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910123|team_assists": {
     "away": "SAS",
@@ -13212,12 +13230,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "SAS: UNDER 31.5 asistencias del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910123|team_rebounds": {
     "away": "SAS",
@@ -13241,12 +13260,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "SAS: OVER 37.5 rebotes del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910123|total": {
     "away": "SAS",
@@ -13268,11 +13288,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "UNDER 244.5 puntos (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T00:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910124|handicap": {
     "away": "UTA",
@@ -13294,11 +13315,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "CHI: +12.5 puntos (hándicap teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910124|team_rebounds": {
     "away": "UTA",
@@ -13322,12 +13344,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "UTA: UNDER 49.5 rebotes del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910124|team_threes": {
     "away": "UTA",
@@ -13351,12 +13374,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "UTA: UNDER 17.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910125|handicap": {
     "away": "MIA",
@@ -13378,11 +13402,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "MEM: +9.5 puntos (hándicap teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910125|team_threes": {
     "away": "MIA",
@@ -13406,12 +13431,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "MEM: OVER 9.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910125|total": {
     "away": "MIA",
@@ -13433,11 +13459,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "UNDER 244.5 puntos (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910126|team_assists": {
     "away": "NYK",
@@ -13461,12 +13488,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 0,
     "retrospective": false,
     "sample_games": 12,
     "selection": "NOP: OVER 19.5 asistencias del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "FALLO"
   },
   "401910126|team_threes": {
     "away": "NYK",
@@ -13490,12 +13518,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "NOP: UNDER 15.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910126|total": {
     "away": "NYK",
@@ -13517,11 +13546,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "UNDER 244.5 puntos (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910127|team_assists": {
     "away": "SAC",
@@ -13545,12 +13575,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "SAC: OVER 19.5 asistencias del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910127|team_rebounds": {
     "away": "SAC",
@@ -13574,12 +13605,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "SAC: OVER 37.5 rebotes del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910127|total": {
     "away": "SAC",
@@ -13601,11 +13633,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "UNDER 244.5 puntos (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:00:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910128|team_assists": {
     "away": "MIL",
@@ -13629,12 +13662,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "HOU: UNDER 34.5 asistencias del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910128|team_threes": {
     "away": "MIL",
@@ -13658,12 +13692,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "HOU: UNDER 17.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910128|total": {
     "away": "MIL",
@@ -13685,11 +13720,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "OVER 209.5 puntos (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T01:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910129|team_rebounds": {
     "away": "LAL",
@@ -13713,12 +13749,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "LAL: OVER 37.5 rebotes del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T02:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910129|team_threes": {
     "away": "LAL",
@@ -13742,12 +13779,13 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "sample_games": 12,
     "selection": "LAL: OVER 9.5 triples del equipo (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T02:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910129|total": {
     "away": "LAL",
@@ -13769,11 +13807,12 @@
     "quality": "EXPERIMENTAL_NO_CALIBRADO",
     "real_price": null,
     "real_price_status": "SIN_CUOTA_OFRECIDA",
-    "result": null,
+    "result": 1,
     "retrospective": false,
     "selection": "OVER 204.5 puntos (teórico)",
+    "settled_utc": "2026-12-17T11:53:19.977764+00:00",
     "start_utc": "2026-12-17T02:30:00+00:00",
-    "status": "PENDIENTE"
+    "status": "ACIERTO"
   },
   "401910130|handicap": {
     "away": "POR",
@@ -18201,6 +18240,339 @@
     "sample_games": 12,
     "selection": "OKC: OVER 9.5 triples del equipo (teórico)",
     "start_utc": "2026-12-24T01:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910183|handicap": {
+    "away": "IND",
+    "contract": {
+      "home_margin_line": -12.5,
+      "side": "home",
+      "type": "handicap"
+    },
+    "created_utc": "2026-12-17T11:53:19.977764+00:00",
+    "estimated": 2.81,
+    "event_id": "401910183",
+    "fair_odds": 1.351,
+    "home": "PHX",
+    "id": "401910183|handicap",
+    "market": "handicap",
+    "model": "ROLLING_POINTS_CONTEXT_V3",
+    "model_version": "NBA_CONTEXT_V3",
+    "probability": 0.739989,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "SIN_CUOTA_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "PHX: +12.5 puntos (hándicap teórico)",
+    "start_utc": "2026-12-24T02:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910183|team_assists": {
+    "away": "IND",
+    "contract": {
+      "direction": "under",
+      "line": 34.5,
+      "stat": "assists",
+      "team": "IND",
+      "type": "team_stat"
+    },
+    "created_utc": "2026-12-17T11:53:19.977764+00:00",
+    "estimated": 27.76,
+    "event_id": "401910183",
+    "fair_odds": 1.336,
+    "home": "PHX",
+    "id": "401910183|team_assists",
+    "market": "team_assists",
+    "model": "ROLLING_TEAM_STATS_V2",
+    "model_version": "NBA_CONTEXT_V3",
+    "probability": 0.748428,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "SIN_CUOTA_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "sample_games": 12,
+    "selection": "IND: UNDER 34.5 asistencias del equipo (teórico)",
+    "start_utc": "2026-12-24T02:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910183|team_threes": {
+    "away": "IND",
+    "contract": {
+      "direction": "under",
+      "line": 17.5,
+      "stat": "threes",
+      "team": "IND",
+      "type": "team_stat"
+    },
+    "created_utc": "2026-12-17T11:53:19.977764+00:00",
+    "estimated": 12.91,
+    "event_id": "401910183",
+    "fair_odds": 1.349,
+    "home": "PHX",
+    "id": "401910183|team_threes",
+    "market": "team_threes",
+    "model": "ROLLING_TEAM_STATS_V2",
+    "model_version": "NBA_CONTEXT_V3",
+    "probability": 0.741255,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "SIN_CUOTA_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "sample_games": 12,
+    "selection": "IND: UNDER 17.5 triples del equipo (teórico)",
+    "start_utc": "2026-12-24T02:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910184|team_assists": {
+    "away": "DEN",
+    "contract": {
+      "direction": "under",
+      "line": 31.5,
+      "stat": "assists",
+      "team": "LAL",
+      "type": "team_stat"
+    },
+    "created_utc": "2026-12-17T11:53:19.977764+00:00",
+    "estimated": 26.65,
+    "event_id": "401910184",
+    "fair_odds": 1.33,
+    "home": "LAL",
+    "id": "401910184|team_assists",
+    "market": "team_assists",
+    "model": "ROLLING_TEAM_STATS_V2",
+    "model_version": "NBA_CONTEXT_V3",
+    "probability": 0.751748,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "SIN_CUOTA_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "sample_games": 12,
+    "selection": "LAL: UNDER 31.5 asistencias del equipo (teórico)",
+    "start_utc": "2026-12-24T03:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910184|team_threes": {
+    "away": "DEN",
+    "contract": {
+      "direction": "under",
+      "line": 17.5,
+      "stat": "threes",
+      "team": "LAL",
+      "type": "team_stat"
+    },
+    "created_utc": "2026-12-17T11:53:19.977764+00:00",
+    "estimated": 13.75,
+    "event_id": "401910184",
+    "fair_odds": 1.332,
+    "home": "LAL",
+    "id": "401910184|team_threes",
+    "market": "team_threes",
+    "model": "ROLLING_TEAM_STATS_V2",
+    "model_version": "NBA_CONTEXT_V3",
+    "probability": 0.750795,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "SIN_CUOTA_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "sample_games": 12,
+    "selection": "LAL: UNDER 17.5 triples del equipo (teórico)",
+    "start_utc": "2026-12-24T03:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910184|total": {
+    "away": "DEN",
+    "contract": {
+      "direction": "over",
+      "line": 209.5,
+      "type": "total"
+    },
+    "created_utc": "2026-12-17T11:53:19.977764+00:00",
+    "estimated": 228.33,
+    "event_id": "401910184",
+    "fair_odds": 1.339,
+    "home": "LAL",
+    "id": "401910184|total",
+    "market": "total",
+    "model": "ROLLING_POINTS_CONTEXT_V3",
+    "model_version": "NBA_CONTEXT_V3",
+    "probability": 0.747036,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "SIN_CUOTA_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "OVER 209.5 puntos (teórico)",
+    "start_utc": "2026-12-24T03:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910185|handicap": {
+    "away": "DAL",
+    "contract": {
+      "home_margin_line": -15.5,
+      "side": "home",
+      "type": "handicap"
+    },
+    "created_utc": "2026-12-17T11:53:19.977764+00:00",
+    "estimated": 0.4,
+    "event_id": "401910185",
+    "fair_odds": 1.34,
+    "home": "SAC",
+    "id": "401910185|handicap",
+    "market": "handicap",
+    "model": "ROLLING_POINTS_CONTEXT_V3",
+    "model_version": "NBA_CONTEXT_V3",
+    "probability": 0.746365,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "SIN_CUOTA_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "SAC: +15.5 puntos (hándicap teórico)",
+    "start_utc": "2026-12-24T03:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910185|team_assists": {
+    "away": "DAL",
+    "contract": {
+      "direction": "over",
+      "line": 22.5,
+      "stat": "assists",
+      "team": "DAL",
+      "type": "team_stat"
+    },
+    "created_utc": "2026-12-17T11:53:19.977764+00:00",
+    "estimated": 27.17,
+    "event_id": "401910185",
+    "fair_odds": 1.342,
+    "home": "SAC",
+    "id": "401910185|team_assists",
+    "market": "team_assists",
+    "model": "ROLLING_TEAM_STATS_V2",
+    "model_version": "NBA_CONTEXT_V3",
+    "probability": 0.745098,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "SIN_CUOTA_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "sample_games": 12,
+    "selection": "DAL: OVER 22.5 asistencias del equipo (teórico)",
+    "start_utc": "2026-12-24T03:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910185|total": {
+    "away": "DAL",
+    "contract": {
+      "direction": "under",
+      "line": 244.5,
+      "type": "total"
+    },
+    "created_utc": "2026-12-17T11:53:19.977764+00:00",
+    "estimated": 225.08,
+    "event_id": "401910185",
+    "fair_odds": 1.329,
+    "home": "SAC",
+    "id": "401910185|total",
+    "market": "total",
+    "model": "ROLLING_POINTS_CONTEXT_V3",
+    "model_version": "NBA_CONTEXT_V3",
+    "probability": 0.752268,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "SIN_CUOTA_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "UNDER 244.5 puntos (teórico)",
+    "start_utc": "2026-12-24T03:00:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910186|team_rebounds": {
+    "away": "GSW",
+    "contract": {
+      "direction": "under",
+      "line": 53.5,
+      "stat": "rebounds",
+      "team": "GSW",
+      "type": "team_stat"
+    },
+    "created_utc": "2026-12-17T11:53:19.977764+00:00",
+    "estimated": 44.53,
+    "event_id": "401910186",
+    "fair_odds": 1.329,
+    "home": "LAC",
+    "id": "401910186|team_rebounds",
+    "market": "team_rebounds",
+    "model": "ROLLING_TEAM_STATS_V2",
+    "model_version": "NBA_CONTEXT_V3",
+    "probability": 0.752543,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "SIN_CUOTA_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "sample_games": 12,
+    "selection": "GSW: UNDER 53.5 rebotes del equipo (teórico)",
+    "start_utc": "2026-12-24T03:30:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910186|team_threes": {
+    "away": "GSW",
+    "contract": {
+      "direction": "over",
+      "line": 9.5,
+      "stat": "threes",
+      "team": "LAC",
+      "type": "team_stat"
+    },
+    "created_utc": "2026-12-17T11:53:19.977764+00:00",
+    "estimated": 13.27,
+    "event_id": "401910186",
+    "fair_odds": 1.335,
+    "home": "LAC",
+    "id": "401910186|team_threes",
+    "market": "team_threes",
+    "model": "ROLLING_TEAM_STATS_V2",
+    "model_version": "NBA_CONTEXT_V3",
+    "probability": 0.749126,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "SIN_CUOTA_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "sample_games": 12,
+    "selection": "LAC: OVER 9.5 triples del equipo (teórico)",
+    "start_utc": "2026-12-24T03:30:00+00:00",
+    "status": "PENDIENTE"
+  },
+  "401910186|total": {
+    "away": "GSW",
+    "contract": {
+      "direction": "under",
+      "line": 244.5,
+      "type": "total"
+    },
+    "created_utc": "2026-12-17T11:53:19.977764+00:00",
+    "estimated": 224.76,
+    "event_id": "401910186",
+    "fair_odds": 1.324,
+    "home": "LAC",
+    "id": "401910186|total",
+    "market": "total",
+    "model": "ROLLING_POINTS_CONTEXT_V3",
+    "model_version": "NBA_CONTEXT_V3",
+    "probability": 0.755007,
+    "quality": "EXPERIMENTAL_NO_CALIBRADO",
+    "real_price": null,
+    "real_price_status": "SIN_CUOTA_OFRECIDA",
+    "result": null,
+    "retrospective": false,
+    "selection": "UNDER 244.5 puntos (teórico)",
+    "start_utc": "2026-12-24T03:30:00+00:00",
     "status": "PENDIENTE"
   },
   "401937079|handicap": {
