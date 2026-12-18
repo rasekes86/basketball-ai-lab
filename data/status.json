@@ -4,9 +4,9 @@
   "boxscores_new": 0,
   "boxscores_unavailable": 0,
   "extras_archived": 21,
-  "extras_displayed": 235,
+  "extras_displayed": 237,
   "extras_evaluated": 20,
-  "extras_theoretical_archived": 219,
+  "extras_theoretical_archived": 221,
   "extras_theoretical_evaluated": 164,
   "extras_theoretical_hits": 106,
   "extras_unit_profit": -6.46,
@@ -222,8 +222,8 @@
   },
   "new_extras": 0,
   "new_settlements": 0,
-  "new_theoretical_extras": 1,
-  "new_top3_picks": 3,
+  "new_theoretical_extras": 2,
+  "new_top3_picks": 6,
   "new_voids": 0,
   "no_historical_repricing": true,
   "no_top3_reasons": {},
@@ -245,16 +245,16 @@
   "source_distinct_games_returned": 88,
   "source_failed_days": 0,
   "source_failures": [],
-  "source_requests": 12,
+  "source_requests": 13,
   "source_successful_days": 12,
   "superseded_future_extras": 0,
   "superseded_future_top3": 0,
   "top3_accuracy": 0.8483,
-  "top3_archived": 732,
+  "top3_archived": 738,
   "top3_brier": 0.13888,
   "top3_evaluated": 567,
   "top3_hits": 481,
-  "top3_original_archived": 732,
+  "top3_original_archived": 738,
   "top3_promoted_to_additional": 0,
   "top3_theoretical_balance": {
     "by_market": {
@@ -303,6 +303,6 @@
     "total_staked_eur": 567.0
   },
   "top3_voided": 0,
-  "upcoming": 55,
-  "updated_utc": "2026-12-18T19:14:58.758149+00:00"
+  "upcoming": 57,
+  "updated_utc": "2026-12-18T23:05:48.429439+00:00"
 }
