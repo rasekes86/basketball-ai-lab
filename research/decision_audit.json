@@ -1,42 +1,42 @@
 {
   "version": "nba-decision-audit-v4.0",
-  "as_of_utc": "2026-12-14T02:32:27.030121+00:00",
+  "as_of_utc": "2026-12-20T16:13:29.863031+00:00",
   "archive_originals_unchanged": true,
   "auto_promote": false,
   "top3": {
-    "archived": 642,
-    "valid_settled": 466,
-    "excluded_or_pending": 176,
+    "archived": 768,
+    "valid_settled": 615,
+    "excluded_or_pending": 153,
     "overall": {
-      "n": 466,
-      "games": 156,
-      "hit_rate_pct": 84.33,
-      "mean_p_pct": 75.18,
-      "brier": 0.141249,
-      "logloss": 0.46188,
-      "calibration_gap_pp": 9.15
+      "n": 615,
+      "games": 205,
+      "hit_rate_pct": 85.04,
+      "mean_p_pct": 75.04,
+      "brier": 0.137761,
+      "logloss": 0.453992,
+      "calibration_gap_pp": 10.01
     },
     "by_market": {
       "handicap": {
         "metrics": {
-          "n": 93,
-          "games": 93,
-          "hit_rate_pct": 82.8,
-          "mean_p_pct": 75.14,
-          "brier": 0.153434,
-          "logloss": 0.491309,
-          "calibration_gap_pp": 7.66
+          "n": 115,
+          "games": 115,
+          "hit_rate_pct": 84.35,
+          "mean_p_pct": 75.02,
+          "brier": 0.144957,
+          "logloss": 0.472049,
+          "calibration_gap_pp": 9.33
         },
         "bins": [
           {
             "band": "60-80",
-            "n": 87,
-            "games": 87,
-            "hit_rate_pct": 83.91,
-            "mean_p_pct": 74.44,
-            "brier": 0.145868,
-            "logloss": 0.472065,
-            "calibration_gap_pp": 9.47
+            "n": 109,
+            "games": 109,
+            "hit_rate_pct": 85.32,
+            "mean_p_pct": 74.45,
+            "brier": 0.138452,
+            "logloss": 0.45563,
+            "calibration_gap_pp": 10.87
           },
           {
             "band": "80-100",
@@ -52,12 +52,12 @@
       },
       "team_assists": {
         "metrics": {
-          "n": 81,
-          "games": 81,
-          "hit_rate_pct": 87.65,
-          "mean_p_pct": 75.67,
-          "brier": 0.123476,
-          "logloss": 0.422263,
+          "n": 111,
+          "games": 111,
+          "hit_rate_pct": 87.39,
+          "mean_p_pct": 75.41,
+          "brier": 0.124736,
+          "logloss": 0.42475,
           "calibration_gap_pp": 11.98
         },
         "bins": [
@@ -73,13 +73,13 @@
           },
           {
             "band": "60-80",
-            "n": 69,
-            "games": 69,
-            "hit_rate_pct": 89.86,
-            "mean_p_pct": 74.72,
-            "brier": 0.113378,
-            "logloss": 0.399513,
-            "calibration_gap_pp": 15.14
+            "n": 99,
+            "games": 99,
+            "hit_rate_pct": 88.89,
+            "mean_p_pct": 74.71,
+            "brier": 0.117851,
+            "logloss": 0.409196,
+            "calibration_gap_pp": 14.18
           },
           {
             "band": "80-100",
@@ -95,13 +95,13 @@
       },
       "team_rebounds": {
         "metrics": {
-          "n": 84,
-          "games": 84,
-          "hit_rate_pct": 88.1,
-          "mean_p_pct": 74.82,
-          "brier": 0.125453,
-          "logloss": 0.427565,
-          "calibration_gap_pp": 13.28
+          "n": 117,
+          "games": 117,
+          "hit_rate_pct": 83.76,
+          "mean_p_pct": 74.76,
+          "brier": 0.145906,
+          "logloss": 0.471948,
+          "calibration_gap_pp": 9.0
         },
         "bins": [
           {
@@ -116,13 +116,13 @@
           },
           {
             "band": "60-80",
-            "n": 79,
-            "games": 79,
-            "hit_rate_pct": 88.61,
-            "mean_p_pct": 74.58,
-            "brier": 0.12077,
-            "logloss": 0.416269,
-            "calibration_gap_pp": 14.03
+            "n": 112,
+            "games": 112,
+            "hit_rate_pct": 83.93,
+            "mean_p_pct": 74.59,
+            "brier": 0.143516,
+            "logloss": 0.465961,
+            "calibration_gap_pp": 9.34
           },
           {
             "band": "80-100",
@@ -138,13 +138,13 @@
       },
       "team_threes": {
         "metrics": {
-          "n": 101,
-          "games": 101,
-          "hit_rate_pct": 80.2,
-          "mean_p_pct": 75.24,
-          "brier": 0.158341,
-          "logloss": 0.498896,
-          "calibration_gap_pp": 4.95
+          "n": 132,
+          "games": 132,
+          "hit_rate_pct": 82.58,
+          "mean_p_pct": 75.1,
+          "brier": 0.14754,
+          "logloss": 0.475159,
+          "calibration_gap_pp": 7.48
         },
         "bins": [
           {
@@ -159,13 +159,13 @@
           },
           {
             "band": "60-80",
-            "n": 88,
-            "games": 88,
-            "hit_rate_pct": 81.82,
-            "mean_p_pct": 74.67,
-            "brier": 0.153356,
-            "logloss": 0.487246,
-            "calibration_gap_pp": 7.15
+            "n": 119,
+            "games": 119,
+            "hit_rate_pct": 84.03,
+            "mean_p_pct": 74.66,
+            "brier": 0.142673,
+            "logloss": 0.463951,
+            "calibration_gap_pp": 9.38
           },
           {
             "band": "80-100",
@@ -181,24 +181,24 @@
       },
       "total": {
         "metrics": {
-          "n": 104,
-          "games": 104,
-          "hit_rate_pct": 84.62,
-          "mean_p_pct": 75.32,
-          "brier": 0.138925,
-          "logloss": 0.455195,
-          "calibration_gap_pp": 9.3
+          "n": 137,
+          "games": 137,
+          "hit_rate_pct": 87.59,
+          "mean_p_pct": 75.1,
+          "brier": 0.124734,
+          "logloss": 0.424356,
+          "calibration_gap_pp": 12.49
         },
         "bins": [
           {
             "band": "60-80",
-            "n": 95,
-            "games": 95,
-            "hit_rate_pct": 84.21,
+            "n": 128,
+            "games": 128,
+            "hit_rate_pct": 87.5,
             "mean_p_pct": 74.43,
-            "brier": 0.142138,
-            "logloss": 0.462931,
-            "calibration_gap_pp": 9.78
+            "brier": 0.126121,
+            "logloss": 0.427929,
+            "calibration_gap_pp": 13.07
           },
           {
             "band": "80-100",
@@ -238,13 +238,13 @@
     },
     "by_version": {
       "NBA_CONTEXT_V3": {
-        "n": 418,
-        "games": 140,
-        "hit_rate_pct": 85.41,
+        "n": 567,
+        "games": 189,
+        "hit_rate_pct": 85.89,
         "mean_p_pct": 74.56,
-        "brier": 0.13649,
-        "logloss": 0.450664,
-        "calibration_gap_pp": 10.85
+        "brier": 0.133957,
+        "logloss": 0.445056,
+        "calibration_gap_pp": 11.33
       },
       "SIN_VERSION": {
         "n": 48,
@@ -258,14 +258,14 @@
     },
     "shadow_calibration": {
       "status": "SOLO_SHADOW",
-      "n": 122,
-      "games": 44,
-      "baseline_brier": 0.153401,
-      "shadow_brier": 0.148664,
-      "baseline_logloss": 0.487683,
-      "shadow_logloss": 0.474638,
-      "delta_brier_base_minus_shadow": 0.004737,
-      "delta_logloss_base_minus_shadow": 0.013044,
+      "n": 271,
+      "games": 93,
+      "baseline_brier": 0.138804,
+      "shadow_brier": 0.13078,
+      "baseline_logloss": 0.455596,
+      "shadow_logloss": 0.432846,
+      "delta_brier_base_minus_shadow": 0.008023,
+      "delta_logloss_base_minus_shadow": 0.02275,
       "promote": false,
       "explanation": "No cambia producción sin holdout futuro independiente y precios reales."
     }
@@ -282,12 +282,12 @@
         "basis": "PRECIO_REAL_ARCHIVADO; NO APUESTA REAL"
       },
       "extra_spreads": {
-        "n": 10,
-        "games": 10,
-        "wins": 4,
-        "profit_units_simulated": -2.22,
-        "roi_pct_simulated": -22.2,
-        "mean_model_ev_pct": 18.42,
+        "n": 11,
+        "games": 11,
+        "wins": 5,
+        "profit_units_simulated": -1.28,
+        "roi_pct_simulated": -11.64,
+        "mean_model_ev_pct": 17.07,
         "basis": "PRECIO_REAL_ARCHIVADO; NO APUESTA REAL"
       },
       "extra_totals": {
@@ -303,7 +303,7 @@
     "excluded": {
       "pendiente_o_anulada": 1
     },
-    "total_priced_settled": 19
+    "total_priced_settled": 20
   },
   "decisions": {
     "automatic_retraining": "BLOCKED_PENDING_INDEPENDENT_FORWARD_TEST",
