@@ -5535,9 +5535,9 @@
   },
   "401910149": {
     "away": "WAS",
-    "away_score": null,
+    "away_score": 102,
     "home": "BKN",
-    "home_score": null,
+    "home_score": 105,
     "id": "401910149",
     "logos": {
       "BKN": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
@@ -5545,7 +5545,7 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-20T20:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910150": {
     "away": "HOU",
