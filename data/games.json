@@ -5857,9 +5857,9 @@
   },
   "401910172": {
     "away": "DET",
-    "away_score": null,
+    "away_score": 102,
     "home": "ATL",
-    "home_score": null,
+    "home_score": 129,
     "id": "401910172",
     "logos": {
       "ATL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
@@ -5867,13 +5867,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T00:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910173": {
     "away": "CHA",
-    "away_score": null,
+    "away_score": 129,
     "home": "ORL",
-    "home_score": null,
+    "home_score": 114,
     "id": "401910173",
     "logos": {
       "CHA": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
@@ -5881,13 +5881,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T00:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910174": {
     "away": "CLE",
-    "away_score": null,
+    "away_score": 125,
     "home": "WAS",
-    "home_score": null,
+    "home_score": 112,
     "id": "401910174",
     "logos": {
       "CLE": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
@@ -5895,13 +5895,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T00:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910175": {
     "away": "POR",
-    "away_score": null,
+    "away_score": 104,
     "home": "BOS",
-    "home_score": null,
+    "home_score": 107,
     "id": "401910175",
     "logos": {
       "BOS": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
@@ -5909,13 +5909,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T00:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910176": {
     "away": "SAS",
-    "away_score": null,
+    "away_score": 94,
     "home": "BKN",
-    "home_score": null,
+    "home_score": 90,
     "id": "401910176",
     "logos": {
       "BKN": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
@@ -5923,13 +5923,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T00:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910177": {
     "away": "CHI",
-    "away_score": null,
+    "away_score": 143,
     "home": "MIA",
-    "home_score": null,
+    "home_score": 110,
     "id": "401910177",
     "logos": {
       "CHI": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
@@ -5937,13 +5937,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T00:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910178": {
     "away": "UTA",
-    "away_score": null,
+    "away_score": 127,
     "home": "NYK",
-    "home_score": null,
+    "home_score": 114,
     "id": "401910178",
     "logos": {
       "NYK": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
@@ -5951,13 +5951,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T00:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910179": {
     "away": "HOU",
-    "away_score": null,
+    "away_score": 124,
     "home": "PHI",
-    "home_score": null,
+    "home_score": 97,
     "id": "401910179",
     "logos": {
       "HOU": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
@@ -5965,13 +5965,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T00:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910180": {
     "away": "TOR",
-    "away_score": null,
+    "away_score": 104,
     "home": "MEM",
-    "home_score": null,
+    "home_score": 141,
     "id": "401910180",
     "logos": {
       "MEM": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
@@ -5979,13 +5979,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T01:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910181": {
     "away": "MIN",
-    "away_score": null,
+    "away_score": 104,
     "home": "MIL",
-    "home_score": null,
+    "home_score": 96,
     "id": "401910181",
     "logos": {
       "MIL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
@@ -5993,13 +5993,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T01:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910182": {
     "away": "OKC",
-    "away_score": null,
+    "away_score": 108,
     "home": "NOP",
-    "home_score": null,
+    "home_score": 98,
     "id": "401910182",
     "logos": {
       "NOP": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
@@ -6007,13 +6007,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T01:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910183": {
     "away": "IND",
-    "away_score": null,
+    "away_score": 111,
     "home": "PHX",
-    "home_score": null,
+    "home_score": 82,
     "id": "401910183",
     "logos": {
       "IND": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
@@ -6021,13 +6021,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T02:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910184": {
     "away": "DEN",
-    "away_score": null,
+    "away_score": 132,
     "home": "LAL",
-    "home_score": null,
+    "home_score": 110,
     "id": "401910184",
     "logos": {
       "DEN": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
@@ -6035,13 +6035,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T03:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910185": {
     "away": "DAL",
-    "away_score": null,
+    "away_score": 117,
     "home": "SAC",
-    "home_score": null,
+    "home_score": 111,
     "id": "401910185",
     "logos": {
       "DAL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
@@ -6049,13 +6049,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T03:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910186": {
     "away": "GSW",
-    "away_score": null,
+    "away_score": 109,
     "home": "LAC",
-    "home_score": null,
+    "home_score": 114,
     "id": "401910186",
     "logos": {
       "GSW": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
@@ -6063,7 +6063,7 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-24T03:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910187": {
     "away": "POR",
@@ -6609,6 +6609,132 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-31T03:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910226": {
+    "away": "SAS",
+    "away_score": null,
+    "home": "CHA",
+    "home_score": null,
+    "id": "401910226",
+    "logos": {
+      "CHA": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "SAS": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2026-12-31T18:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910227": {
+    "away": "MIL",
+    "away_score": null,
+    "home": "ATL",
+    "home_score": null,
+    "id": "401910227",
+    "logos": {
+      "ATL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "MIL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2026-12-31T20:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910228": {
+    "away": "LAC",
+    "away_score": null,
+    "home": "CLE",
+    "home_score": null,
+    "id": "401910228",
+    "logos": {
+      "CLE": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "LAC": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2026-12-31T20:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910229": {
+    "away": "ORL",
+    "away_score": null,
+    "home": "IND",
+    "home_score": null,
+    "id": "401910229",
+    "logos": {
+      "IND": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+      "ORL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2026-12-31T20:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910230": {
+    "away": "DEN",
+    "away_score": null,
+    "home": "MIN",
+    "home_score": null,
+    "id": "401910230",
+    "logos": {
+      "DEN": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "MIN": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2026-12-31T21:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910231": {
+    "away": "BKN",
+    "away_score": null,
+    "home": "SAC",
+    "home_score": null,
+    "id": "401910231",
+    "logos": {
+      "BKN": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "SAC": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2026-12-31T23:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910232": {
+    "away": "LAL",
+    "away_score": null,
+    "home": "NOP",
+    "home_score": null,
+    "id": "401910232",
+    "logos": {
+      "LAL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "NOP": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2027-01-01T01:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910233": {
+    "away": "MIA",
+    "away_score": null,
+    "home": "OKC",
+    "home_score": null,
+    "id": "401910233",
+    "logos": {
+      "MIA": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "OKC": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2027-01-01T01:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910234": {
+    "away": "NYK",
+    "away_score": null,
+    "home": "PHX",
+    "home_score": null,
+    "id": "401910234",
+    "logos": {
+      "NYK": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+      "PHX": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2027-01-01T02:00:00+00:00",
     "status": "SCHEDULED"
   },
   "401937079": {
