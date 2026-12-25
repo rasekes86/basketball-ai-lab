@@ -179,6 +179,26 @@
       }
     }
   },
+  "401909097": {
+    "away": "SAS",
+    "home": "NYK",
+    "id": "401909097",
+    "retrieved_utc": "2026-12-25T23:34:08.879537+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-25T17:00:00+00:00",
+    "teams": {
+      "NYK": {
+        "assists": 20,
+        "rebounds": 49,
+        "threes": 6
+      },
+      "SAS": {
+        "assists": 20,
+        "rebounds": 46,
+        "threes": 11
+      }
+    }
+  },
   "401909277": {
     "away": "CHA",
     "home": "WAS",
