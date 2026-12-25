@@ -7,13 +7,13 @@
   "extras_displayed": 287,
   "extras_evaluated": 20,
   "extras_theoretical_archived": 271,
-  "extras_theoretical_evaluated": 218,
+  "extras_theoretical_evaluated": 219,
   "extras_theoretical_hits": 140,
   "extras_unit_profit": -6.46,
   "extras_verified_priced": 20,
   "extras_voided": 1,
   "extras_with_real_price": 21,
-  "final_games": 453,
+  "final_games": 454,
   "forecast_model_version": "NBA_CONTEXT_V3",
   "games": 512,
   "historical_coverage": {
@@ -221,7 +221,7 @@
     }
   },
   "new_extras": 0,
-  "new_settlements": 0,
+  "new_settlements": 1,
   "new_theoretical_extras": 0,
   "new_top3_picks": 0,
   "new_voids": 0,
@@ -233,9 +233,9 @@
   "odds_recheck_result": null,
   "odds_status": "YA_CONSULTADO_HOY",
   "one_time_refresh_applied": false,
-  "pending_postmatch_games": 0,
-  "pending_postmatch_selections": 0,
-  "pending_postmatch_team_stats": 0,
+  "pending_postmatch_games": 1,
+  "pending_postmatch_selections": 3,
+  "pending_postmatch_team_stats": 3,
   "provider": "ESPN (public, undocumented)",
   "quality": "EXPERIMENTAL_NO_CALIBRADO",
   "review_required": {},
@@ -303,6 +303,6 @@
     "total_staked_eur": 729.0
   },
   "top3_voided": 0,
-  "upcoming": 53,
-  "updated_utc": "2026-12-25T16:41:20.355997+00:00"
+  "upcoming": 51,
+  "updated_utc": "2026-12-25T20:05:51.201191+00:00"
 }
