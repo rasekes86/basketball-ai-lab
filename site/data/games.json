@@ -169,9 +169,9 @@
   },
   "401909100": {
     "away": "OKC",
-    "away_score": null,
+    "away_score": 114,
     "home": "MIN",
-    "home_score": null,
+    "home_score": 107,
     "id": "401909100",
     "logos": {
       "MIN": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
@@ -179,13 +179,13 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-26T01:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401909101": {
     "away": "DEN",
-    "away_score": null,
+    "away_score": 116,
     "home": "GSW",
-    "home_score": null,
+    "home_score": 108,
     "id": "401909101",
     "logos": {
       "DEN": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
@@ -193,7 +193,7 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-26T03:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401909277": {
     "away": "CHA",
