@@ -8639,6 +8639,26 @@
       }
     }
   },
+  "401910187": {
+    "away": "POR",
+    "home": "WAS",
+    "id": "401910187",
+    "retrieved_utc": "2026-12-26T23:01:31.363744+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-26T18:00:00+00:00",
+    "teams": {
+      "POR": {
+        "assists": 23,
+        "rebounds": 57,
+        "threes": 10
+      },
+      "WAS": {
+        "assists": 31,
+        "rebounds": 43,
+        "threes": 15
+      }
+    }
+  },
   "401937079": {
     "away": "BOS",
     "home": "ATL",
