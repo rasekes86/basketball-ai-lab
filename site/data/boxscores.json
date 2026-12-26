@@ -199,6 +199,26 @@
       }
     }
   },
+  "401909098": {
+    "away": "MIA",
+    "home": "BOS",
+    "id": "401909098",
+    "retrieved_utc": "2026-12-26T02:27:19.544101+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-25T19:30:00+00:00",
+    "teams": {
+      "BOS": {
+        "assists": 29,
+        "rebounds": 54,
+        "threes": 21
+      },
+      "MIA": {
+        "assists": 19,
+        "rebounds": 34,
+        "threes": 13
+      }
+    }
+  },
   "401909277": {
     "away": "CHA",
     "home": "WAS",

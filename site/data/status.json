@@ -1,21 +1,21 @@
 {
   "advanced_stats_enabled": true,
-  "boxscores_archived": 454,
+  "boxscores_archived": 455,
   "boxscores_new": 1,
   "boxscores_unavailable": 0,
   "extras_archived": 21,
-  "extras_displayed": 288,
+  "extras_displayed": 292,
   "extras_evaluated": 20,
-  "extras_theoretical_archived": 272,
-  "extras_theoretical_evaluated": 220,
-  "extras_theoretical_hits": 141,
+  "extras_theoretical_archived": 276,
+  "extras_theoretical_evaluated": 221,
+  "extras_theoretical_hits": 142,
   "extras_unit_profit": -6.46,
   "extras_verified_priced": 20,
   "extras_voided": 1,
   "extras_with_real_price": 21,
-  "final_games": 455,
+  "final_games": 456,
   "forecast_model_version": "NBA_CONTEXT_V3",
-  "games": 512,
+  "games": 522,
   "historical_coverage": {
     "by_team": {
       "ATL": {
@@ -29,9 +29,9 @@
         "threes": 30
       },
       "BOS": {
-        "assists": 31,
-        "rebounds": 31,
-        "threes": 31
+        "assists": 32,
+        "rebounds": 32,
+        "threes": 32
       },
       "CHA": {
         "assists": 29,
@@ -94,9 +94,9 @@
         "threes": 32
       },
       "MIA": {
-        "assists": 30,
-        "rebounds": 30,
-        "threes": 30
+        "assists": 31,
+        "rebounds": 31,
+        "threes": 31
       },
       "MIL": {
         "assists": 32,
@@ -176,7 +176,7 @@
       "rebounds": 30,
       "threes": 30
     },
-    "verified_games": 454
+    "verified_games": 455
   },
   "history_backfill_mode": "DAILY",
   "history_summary_budget": 35,
@@ -184,21 +184,21 @@
   "logo_teams": 30,
   "market_metrics": {
     "handicap": {
-      "accuracy": 0.8358,
-      "brier": 0.1484,
-      "evaluated": 134,
+      "accuracy": 0.8296,
+      "brier": 0.15144,
+      "evaluated": 135,
       "hits": 112
     },
     "team_assists": {
-      "accuracy": 0.8507,
-      "brier": 0.13648,
-      "evaluated": 134,
-      "hits": 114
+      "accuracy": 0.8519,
+      "brier": 0.13594,
+      "evaluated": 135,
+      "hits": 115
     },
     "team_rebounds": {
-      "accuracy": 0.8519,
-      "brier": 0.13861,
-      "evaluated": 135,
+      "accuracy": 0.8456,
+      "brier": 0.14167,
+      "evaluated": 136,
       "hits": 115
     },
     "team_threes": {
@@ -221,17 +221,17 @@
     }
   },
   "new_extras": 0,
-  "new_settlements": 5,
-  "new_theoretical_extras": 1,
-  "new_top3_picks": 3,
+  "new_settlements": 4,
+  "new_theoretical_extras": 4,
+  "new_top3_picks": 12,
   "new_voids": 0,
   "no_historical_repricing": true,
   "no_top3_reasons": {},
   "notice": "Top 3 y cuarta referencia teórica usan cuotas justas matemáticas NO ofrecidas. Solo las adicionales reales tienen bookmaker y precio archivado. Todas las simulaciones son hipotéticas.",
-  "odds_calls_month": 75,
-  "odds_quoted_outcomes_this_run": 0,
+  "odds_calls_month": 78,
+  "odds_quoted_outcomes_this_run": 320,
   "odds_recheck_result": null,
-  "odds_status": "YA_CONSULTADO_HOY",
+  "odds_status": "OK",
   "one_time_refresh_applied": false,
   "pending_postmatch_games": 1,
   "pending_postmatch_selections": 2,
@@ -249,32 +249,32 @@
   "source_successful_days": 12,
   "superseded_future_extras": 0,
   "superseded_future_top3": 0,
-  "top3_accuracy": 0.8513,
-  "top3_archived": 891,
-  "top3_brier": 0.13736,
-  "top3_evaluated": 733,
-  "top3_hits": 624,
-  "top3_original_archived": 891,
+  "top3_accuracy": 0.8492,
+  "top3_archived": 903,
+  "top3_brier": 0.1384,
+  "top3_evaluated": 736,
+  "top3_hits": 625,
+  "top3_original_archived": 903,
   "top3_promoted_to_additional": 0,
   "top3_theoretical_balance": {
     "by_market": {
       "handicap": {
         "hits": 112,
-        "net_eur": 15.981,
-        "roi_pct": 11.93,
-        "settled": 134
+        "net_eur": 14.981,
+        "roi_pct": 11.1,
+        "settled": 135
       },
       "team_assists": {
-        "hits": 114,
-        "net_eur": 17.57,
-        "roi_pct": 13.11,
-        "settled": 134
+        "hits": 115,
+        "net_eur": 17.907,
+        "roi_pct": 13.26,
+        "settled": 135
       },
       "team_rebounds": {
         "hits": 115,
-        "net_eur": 19.131,
-        "roi_pct": 14.17,
-        "settled": 135
+        "net_eur": 18.131,
+        "roi_pct": 13.33,
+        "settled": 136
       },
       "team_threes": {
         "hits": 139,
@@ -295,14 +295,14 @@
         "settled": 3
       }
     },
-    "net_eur": 100.129,
+    "net_eur": 98.467,
     "price_basis": "MATHEMATICAL_1_OVER_P_NOT_OFFERED",
-    "roi_pct": 13.66,
-    "settled": 733,
+    "roi_pct": 13.38,
+    "settled": 736,
     "stake_eur": 1.0,
-    "total_staked_eur": 733.0
+    "total_staked_eur": 736.0
   },
   "top3_voided": 0,
-  "upcoming": 51,
-  "updated_utc": "2026-12-25T23:34:08.879537+00:00"
+  "upcoming": 54,
+  "updated_utc": "2026-12-26T02:27:19.544101+00:00"
 }
