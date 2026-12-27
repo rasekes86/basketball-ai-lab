@@ -6179,9 +6179,9 @@
   },
   "401910195": {
     "away": "OKC",
-    "away_score": null,
+    "away_score": 119,
     "home": "HOU",
-    "home_score": null,
+    "home_score": 102,
     "id": "401910195",
     "logos": {
       "HOU": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
@@ -6189,7 +6189,7 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-27T20:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910196": {
     "away": "WAS",
