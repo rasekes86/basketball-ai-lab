@@ -7283,6 +7283,76 @@
     "start_utc": "2027-01-06T03:00:00+00:00",
     "status": "SCHEDULED"
   },
+  "401910274": {
+    "away": "UTA",
+    "away_score": null,
+    "home": "BKN",
+    "home_score": null,
+    "id": "401910274",
+    "logos": {
+      "BKN": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "UTA": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2027-01-07T00:30:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910275": {
+    "away": "OKC",
+    "away_score": null,
+    "home": "PHI",
+    "home_score": null,
+    "id": "401910275",
+    "logos": {
+      "OKC": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+      "PHI": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2027-01-07T00:30:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910276": {
+    "away": "POR",
+    "away_score": null,
+    "home": "NOP",
+    "home_score": null,
+    "id": "401910276",
+    "logos": {
+      "NOP": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "POR": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2027-01-07T01:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910277": {
+    "away": "IND",
+    "away_score": null,
+    "home": "SAS",
+    "home_score": null,
+    "id": "401910277",
+    "logos": {
+      "IND": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+      "SAS": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2027-01-07T01:00:00+00:00",
+    "status": "SCHEDULED"
+  },
+  "401910278": {
+    "away": "NYK",
+    "away_score": null,
+    "home": "GSW",
+    "home_score": null,
+    "id": "401910278",
+    "logos": {
+      "GSW": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+      "NYK": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+    },
+    "source": "ESPN",
+    "start_utc": "2027-01-07T03:00:00+00:00",
+    "status": "SCHEDULED"
+  },
   "401937079": {
     "away": "BOS",
     "away_score": 111,
