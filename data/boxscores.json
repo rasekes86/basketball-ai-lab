@@ -9419,6 +9419,26 @@
       }
     }
   },
+  "401910226": {
+    "away": "SAS",
+    "home": "CHA",
+    "id": "401910226",
+    "retrieved_utc": "2027-01-01T00:57:04.013767+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-31T18:00:00+00:00",
+    "teams": {
+      "CHA": {
+        "assists": 20,
+        "rebounds": 36,
+        "threes": 12
+      },
+      "SAS": {
+        "assists": 31,
+        "rebounds": 43,
+        "threes": 14
+      }
+    }
+  },
   "401937079": {
     "away": "BOS",
     "home": "ATL",
