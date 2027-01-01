@@ -6683,9 +6683,9 @@
   },
   "401910231": {
     "away": "BKN",
-    "away_score": null,
+    "away_score": 129,
     "home": "SAC",
-    "home_score": null,
+    "home_score": 105,
     "id": "401910231",
     "logos": {
       "BKN": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
@@ -6693,7 +6693,7 @@
     },
     "source": "ESPN",
     "start_utc": "2026-12-31T23:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910232": {
     "away": "LAL",
