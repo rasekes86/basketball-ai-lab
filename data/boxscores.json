@@ -9519,6 +9519,86 @@
       }
     }
   },
+  "401910231": {
+    "away": "BKN",
+    "home": "SAC",
+    "id": "401910231",
+    "retrieved_utc": "2027-01-01T13:55:37.620621+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2026-12-31T23:00:00+00:00",
+    "teams": {
+      "BKN": {
+        "assists": 30,
+        "rebounds": 34,
+        "threes": 22
+      },
+      "SAC": {
+        "assists": 20,
+        "rebounds": 47,
+        "threes": 7
+      }
+    }
+  },
+  "401910232": {
+    "away": "LAL",
+    "home": "NOP",
+    "id": "401910232",
+    "retrieved_utc": "2027-01-01T13:55:37.620621+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2027-01-01T01:00:00+00:00",
+    "teams": {
+      "LAL": {
+        "assists": 26,
+        "rebounds": 35,
+        "threes": 13
+      },
+      "NOP": {
+        "assists": 17,
+        "rebounds": 44,
+        "threes": 5
+      }
+    }
+  },
+  "401910233": {
+    "away": "MIA",
+    "home": "OKC",
+    "id": "401910233",
+    "retrieved_utc": "2027-01-01T13:55:37.620621+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2027-01-01T01:00:00+00:00",
+    "teams": {
+      "MIA": {
+        "assists": 24,
+        "rebounds": 40,
+        "threes": 15
+      },
+      "OKC": {
+        "assists": 24,
+        "rebounds": 37,
+        "threes": 18
+      }
+    }
+  },
+  "401910234": {
+    "away": "NYK",
+    "home": "PHX",
+    "id": "401910234",
+    "retrieved_utc": "2027-01-01T13:55:37.620621+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2027-01-01T02:00:00+00:00",
+    "teams": {
+      "NYK": {
+        "assists": 18,
+        "rebounds": 35,
+        "threes": 11
+      },
+      "PHX": {
+        "assists": 28,
+        "rebounds": 48,
+        "threes": 15
+      }
+    }
+  },
   "401937079": {
     "away": "BOS",
     "home": "ATL",
