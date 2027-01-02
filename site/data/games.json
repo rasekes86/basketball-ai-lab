@@ -6753,9 +6753,9 @@
   },
   "401910236": {
     "away": "ORL",
-    "away_score": null,
+    "away_score": 104,
     "home": "DET",
-    "home_score": null,
+    "home_score": 119,
     "id": "401910236",
     "logos": {
       "DET": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
@@ -6763,13 +6763,13 @@
     },
     "source": "ESPN",
     "start_utc": "2027-01-02T00:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910237": {
     "away": "LAC",
-    "away_score": null,
+    "away_score": 95,
     "home": "TOR",
-    "home_score": null,
+    "home_score": 130,
     "id": "401910237",
     "logos": {
       "LAC": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
@@ -6777,13 +6777,13 @@
     },
     "source": "ESPN",
     "start_utc": "2027-01-02T00:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910238": {
     "away": "PHI",
-    "away_score": null,
+    "away_score": 113,
     "home": "MIL",
-    "home_score": null,
+    "home_score": 101,
     "id": "401910238",
     "logos": {
       "MIL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
@@ -6791,13 +6791,13 @@
     },
     "source": "ESPN",
     "start_utc": "2027-01-02T01:00:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910239": {
     "away": "DAL",
-    "away_score": null,
+    "away_score": 114,
     "home": "HOU",
-    "home_score": null,
+    "home_score": 104,
     "id": "401910239",
     "logos": {
       "DAL": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
@@ -6805,13 +6805,13 @@
     },
     "source": "ESPN",
     "start_utc": "2027-01-02T01:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910240": {
     "away": "BOS",
-    "away_score": null,
+    "away_score": 121,
     "home": "UTA",
-    "home_score": null,
+    "home_score": 107,
     "id": "401910240",
     "logos": {
       "BOS": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
@@ -6819,7 +6819,7 @@
     },
     "source": "ESPN",
     "start_utc": "2027-01-02T02:30:00+00:00",
-    "status": "SCHEDULED"
+    "status": "FINAL"
   },
   "401910241": {
     "away": "CLE",

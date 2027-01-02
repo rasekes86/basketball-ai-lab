@@ -9599,6 +9599,126 @@
       }
     }
   },
+  "401910235": {
+    "away": "SAS",
+    "home": "WAS",
+    "id": "401910235",
+    "retrieved_utc": "2027-01-02T12:36:35.753818+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2027-01-01T22:00:00+00:00",
+    "teams": {
+      "SAS": {
+        "assists": 31,
+        "rebounds": 46,
+        "threes": 11
+      },
+      "WAS": {
+        "assists": 25,
+        "rebounds": 39,
+        "threes": 12
+      }
+    }
+  },
+  "401910236": {
+    "away": "ORL",
+    "home": "DET",
+    "id": "401910236",
+    "retrieved_utc": "2027-01-02T12:36:35.753818+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2027-01-02T00:30:00+00:00",
+    "teams": {
+      "DET": {
+        "assists": 34,
+        "rebounds": 44,
+        "threes": 12
+      },
+      "ORL": {
+        "assists": 28,
+        "rebounds": 36,
+        "threes": 14
+      }
+    }
+  },
+  "401910237": {
+    "away": "LAC",
+    "home": "TOR",
+    "id": "401910237",
+    "retrieved_utc": "2027-01-02T12:36:35.753818+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2027-01-02T00:30:00+00:00",
+    "teams": {
+      "LAC": {
+        "assists": 22,
+        "rebounds": 42,
+        "threes": 11
+      },
+      "TOR": {
+        "assists": 34,
+        "rebounds": 48,
+        "threes": 17
+      }
+    }
+  },
+  "401910238": {
+    "away": "PHI",
+    "home": "MIL",
+    "id": "401910238",
+    "retrieved_utc": "2027-01-02T12:36:35.753818+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2027-01-02T01:00:00+00:00",
+    "teams": {
+      "MIL": {
+        "assists": 17,
+        "rebounds": 43,
+        "threes": 12
+      },
+      "PHI": {
+        "assists": 25,
+        "rebounds": 36,
+        "threes": 8
+      }
+    }
+  },
+  "401910239": {
+    "away": "DAL",
+    "home": "HOU",
+    "id": "401910239",
+    "retrieved_utc": "2027-01-02T12:36:35.753818+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2027-01-02T01:30:00+00:00",
+    "teams": {
+      "DAL": {
+        "assists": 25,
+        "rebounds": 45,
+        "threes": 7
+      },
+      "HOU": {
+        "assists": 29,
+        "rebounds": 37,
+        "threes": 11
+      }
+    }
+  },
+  "401910240": {
+    "away": "BOS",
+    "home": "UTA",
+    "id": "401910240",
+    "retrieved_utc": "2027-01-02T12:36:35.753818+00:00",
+    "source": "ESPN summary",
+    "start_utc": "2027-01-02T02:30:00+00:00",
+    "teams": {
+      "BOS": {
+        "assists": 28,
+        "rebounds": 46,
+        "threes": 16
+      },
+      "UTA": {
+        "assists": 29,
+        "rebounds": 38,
+        "threes": 16
+      }
+    }
+  },
   "401937079": {
     "away": "BOS",
     "home": "ATL",
